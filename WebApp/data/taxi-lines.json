@@ -1,0 +1,1479 @@
+{
+  "note": "Hand-curated shared taxi (تاکسی خطی) lines for 7-Khat. The first 20 lines, 21 places, route text and fares are approximate and written by hand; coordinates are approximate points at the named squares. Lines 111 and up were added from the published 1404 (2025-2026) Tehran taxi fare table (momtaznews.com, line code, origin, destination and car fare in rial converted to toman) for in-city routes; coordinates are approximate points at the named squares. Fares are estimates and must be checked with the driver.",
+  "places": [
+    {
+      "slug": "tajrish",
+      "name": "میدان تجریش",
+      "name_en": "Tajrish Square",
+      "lat": 35.8046,
+      "lng": 51.4335
+    },
+    {
+      "slug": "gholhak",
+      "name": "میدان قلهک",
+      "name_en": "Gholhak Square",
+      "lat": 35.7728,
+      "lng": 51.4379
+    },
+    {
+      "slug": "parkway",
+      "name": "پارک‌وی",
+      "name_en": "Parkway",
+      "lat": 35.7689,
+      "lng": 51.4194
+    },
+    {
+      "slug": "vank",
+      "name": "میدان ونک",
+      "name_en": "Vanak Square",
+      "lat": 35.7588,
+      "lng": 51.4102
+    },
+    {
+      "slug": "valiasr",
+      "name": "میدان ولیعصر",
+      "name_en": "Valiasr Square",
+      "lat": 35.712,
+      "lng": 51.4079
+    },
+    {
+      "slug": "7tir",
+      "name": "میدان هفتم تیر",
+      "name_en": "Haftom-e Tir Square",
+      "lat": 35.7147,
+      "lng": 51.4274
+    },
+    {
+      "slug": "sanaat",
+      "name": "میدان صنعت",
+      "name_en": "Sanat Square",
+      "lat": 35.7545,
+      "lng": 51.3674
+    },
+    {
+      "slug": "enghelab",
+      "name": "میدان انقلاب",
+      "name_en": "Enghelab Square",
+      "lat": 35.7012,
+      "lng": 51.39
+    },
+    {
+      "slug": "azadi",
+      "name": "میدان آزادی",
+      "name_en": "Azadi Square",
+      "lat": 35.7009,
+      "lng": 51.336
+    },
+    {
+      "slug": "sadeghiyeh",
+      "name": "میدان صادقیه",
+      "name_en": "Sadeghiyeh Square",
+      "lat": 35.7176,
+      "lng": 51.331
+    },
+    {
+      "slug": "moniriyeh",
+      "name": "میدان منیریه",
+      "name_en": "Moniriyeh Square",
+      "lat": 35.6811,
+      "lng": 51.4016
+    },
+    {
+      "slug": "razi",
+      "name": "میدان رازی",
+      "name_en": "Razi Square",
+      "lat": 35.674,
+      "lng": 51.386
+    },
+    {
+      "slug": "molavi",
+      "name": "چهارراه مولوی",
+      "name_en": "Molavi Crossroad",
+      "lat": 35.6682,
+      "lng": 51.4165
+    },
+    {
+      "slug": "baharestan",
+      "name": "میدان بهارستان",
+      "name_en": "Baharestan Square",
+      "lat": 35.692,
+      "lng": 51.4328
+    },
+    {
+      "slug": "emam-hossein",
+      "name": "میدان امام حسین",
+      "name_en": "Emam Hossein Square",
+      "lat": 35.7022,
+      "lng": 51.4457
+    },
+    {
+      "slug": "shohada",
+      "name": "میدان شهدا",
+      "name_en": "Shohada Square",
+      "lat": 35.6905,
+      "lng": 51.4476
+    },
+    {
+      "slug": "ghiam",
+      "name": "میدان قیام",
+      "name_en": "Ghiyam Square",
+      "lat": 35.67,
+      "lng": 51.4373
+    },
+    {
+      "slug": "khorasan",
+      "name": "میدان خراسان",
+      "name_en": "Khorasan Square",
+      "lat": 35.6641,
+      "lng": 51.4452
+    },
+    {
+      "slug": "shoush",
+      "name": "میدان شوش",
+      "name_en": "Shoush Square",
+      "lat": 35.6574,
+      "lng": 51.4141
+    },
+    {
+      "slug": "south-terminal",
+      "name": "پایانه جنوب",
+      "name_en": "South Terminal",
+      "lat": 35.6508,
+      "lng": 51.4166
+    },
+    {
+      "slug": "khavaran",
+      "name": "میدان خاوران",
+      "name_en": "Khavaran Square",
+      "lat": 35.661,
+      "lng": 51.49
+    },
+    {
+      "slug": "ghods",
+      "name": "میدان قدس",
+      "name_en": "Ghods Square",
+      "lat": 35.8013,
+      "lng": 51.4358
+    },
+    {
+      "slug": "nobonyad",
+      "name": "میدان نوبنیاد",
+      "name_en": "Nobonyad Square",
+      "lat": 35.7852,
+      "lng": 51.4605
+    },
+    {
+      "slug": "minicity",
+      "name": "چهارراه مینی‌سیتی",
+      "name_en": "Mini City Crossroad",
+      "lat": 35.789,
+      "lng": 51.468
+    },
+    {
+      "slug": "seyed-khandan",
+      "name": "پل سیدخندان",
+      "name_en": "Seyed Khandan Bridge",
+      "lat": 35.7348,
+      "lng": 51.4378
+    },
+    {
+      "slug": "resalat",
+      "name": "میدان رسالت",
+      "name_en": "Resalat Square",
+      "lat": 35.7575,
+      "lng": 51.473
+    },
+    {
+      "slug": "argentine",
+      "name": "میدان آرژانتین",
+      "name_en": "Argentine Square",
+      "lat": 35.7247,
+      "lng": 51.4185
+    },
+    {
+      "slug": "fatemi",
+      "name": "میدان فاطمی",
+      "name_en": "Fatemi Square",
+      "lat": 35.719,
+      "lng": 51.4059
+    },
+    {
+      "slug": "railway",
+      "name": "میدان راه‌آهن",
+      "name_en": "Railway Square",
+      "lat": 35.6595,
+      "lng": 51.3805
+    },
+    {
+      "slug": "emam-khomeini",
+      "name": "میدان امام خمینی",
+      "name_en": "Emam Khomeini Square",
+      "lat": 35.6863,
+      "lng": 51.426
+    },
+    {
+      "slug": "sazman-ab",
+      "name": "پایانه سازمان آب",
+      "name_en": "Sazman Ab Terminal",
+      "lat": 35.748,
+      "lng": 51.326
+    },
+    {
+      "slug": "punak",
+      "name": "میدان پونک",
+      "name_en": "Poonak Square",
+      "lat": 35.7517,
+      "lng": 51.3222
+    },
+    {
+      "slug": "jannat-abad",
+      "name": "پایانه جنت‌آباد",
+      "name_en": "Jannat Abad Terminal",
+      "lat": 35.749,
+      "lng": 51.3
+    },
+    {
+      "slug": "shahran",
+      "name": "فلکه دوم شهران",
+      "name_en": "Shahran Second Roundabout",
+      "lat": 35.764,
+      "lng": 51.303
+    },
+    {
+      "slug": "saadat-abad",
+      "name": "بلوار مرزداران",
+      "name_en": "Marzdaran Boulevard",
+      "lat": 35.739,
+      "lng": 51.352
+    },
+    {
+      "slug": "gisha",
+      "name": "گیشا",
+      "name_en": "Gisha",
+      "lat": 35.73,
+      "lng": 51.373
+    },
+    {
+      "slug": "tehranpars",
+      "name": "چهارراه تهرانپارس",
+      "name_en": "Tehranpars Crossroad",
+      "lat": 35.7355,
+      "lng": 51.523
+    },
+    {
+      "slug": "eshragh",
+      "name": "چهارراه اشراق",
+      "name_en": "Eshragh Crossroad",
+      "lat": 35.7407,
+      "lng": 51.5072
+    },
+    {
+      "slug": "horevi",
+      "name": "میدان هروی",
+      "name_en": "Horevi Square",
+      "lat": 35.7683,
+      "lng": 51.4788
+    },
+    {
+      "slug": "gholbndak",
+      "name": "چهارراه گلوبندک",
+      "name_en": "Golbndak Crossroad",
+      "lat": 35.676,
+      "lng": 51.427
+    },
+    {
+      "slug": "shush-east",
+      "name": "پایانه شوش شرقی",
+      "name_en": "East Shush Terminal",
+      "lat": 35.657,
+      "lng": 51.42
+    },
+    {
+      "slug": "mahallati",
+      "name": "پایانه شهید محلاتی",
+      "name_en": "Shahid Mahallati Terminal",
+      "lat": 35.691,
+      "lng": 51.487
+    }
+  ],
+  "lines": [
+    {
+      "id": "taxi:tajrish-parkway",
+      "code": 1,
+      "name": "تاکسی تجریش – پارک‌وی",
+      "name_en": "Tajrish – Parkway",
+      "stops": [
+        "tajrish",
+        "gholhak",
+        "parkway"
+      ],
+      "route": "خیابان شریعتی از میدان تجریش تا پارک‌وی",
+      "fare_toman": 25000
+    },
+    {
+      "id": "taxi:vank-7tir",
+      "code": 3,
+      "name": "تاکسی ونک – هفتم تیر",
+      "name_en": "Vanak – Haftom-e Tir",
+      "stops": [
+        "vank",
+        "7tir"
+      ],
+      "route": "خیابان ولیعصر و خیابان مفتح",
+      "fare_toman": 25000
+    },
+    {
+      "id": "taxi:valiasr-moniriyeh",
+      "code": 4,
+      "name": "تاکسی ولیعصر – منیریه",
+      "name_en": "Valiasr – Moniriyeh",
+      "stops": [
+        "valiasr",
+        "moniriyeh"
+      ],
+      "route": "خیابان ولیعصر از میدان ولیعصر تا میدان منیریه",
+      "fare_toman": 20000
+    },
+    {
+      "id": "taxi:azadi-sadeghiyeh",
+      "code": 6,
+      "name": "تاکسی آزادی – صادقیه",
+      "name_en": "Azadi – Sadeghiyeh",
+      "stops": [
+        "azadi",
+        "sadeghiyeh"
+      ],
+      "route": "بزرگراه محمدعلی جناح از آزادی تا صادقیه",
+      "fare_toman": 20000
+    },
+    {
+      "id": "taxi:azadi-south-terminal",
+      "code": 7,
+      "name": "تاکسی آزادی – پایانه جنوب",
+      "name_en": "Azadi – South Terminal",
+      "stops": [
+        "azadi",
+        "south-terminal"
+      ],
+      "route": "بزرگراه سعیدی و خیابان عباسی",
+      "fare_toman": 25000
+    },
+    {
+      "id": "taxi:enghelab-baharestan",
+      "code": 8,
+      "name": "تاکسی انقلاب – بهارستان",
+      "name_en": "Enghelab – Baharestan",
+      "stops": [
+        "enghelab",
+        "baharestan"
+      ],
+      "route": "خیابان انقلاب از میدان انقلاب تا چهارراه سرچشمه و بهارستان",
+      "fare_toman": 20000
+    },
+    {
+      "id": "taxi:baharestan-khorasan",
+      "code": 9,
+      "name": "تاکسی بهارستان – خراسان",
+      "name_en": "Baharestan – Khorasan",
+      "stops": [
+        "baharestan",
+        "shohada",
+        "khorasan"
+      ],
+      "route": "خیابان ۱۷ شهریور از بهارستان تا میدان خراسان",
+      "fare_toman": 20000
+    },
+    {
+      "id": "taxi:shohada-khorasan",
+      "code": 10,
+      "name": "تاکسی شهدا – خراسان",
+      "name_en": "Shohada – Khorasan",
+      "stops": [
+        "shohada",
+        "khorasan"
+      ],
+      "route": "خیابان ۱۷ شهریور از میدان شهدا تا میدان خراسان",
+      "fare_toman": 15000
+    },
+    {
+      "id": "taxi:khorasan-ghiam",
+      "code": 11,
+      "name": "تاکسی خراسان – قیام",
+      "name_en": "Khorasan – Ghiyam",
+      "stops": [
+        "khorasan",
+        "ghiam"
+      ],
+      "route": "خیابان ری از میدان خراسان تا میدان قیام",
+      "fare_toman": 15000
+    },
+    {
+      "id": "taxi:shoush-south-terminal",
+      "code": 12,
+      "name": "تاکسی شوش – پایانه جنوب",
+      "name_en": "Shoush – South Terminal",
+      "stops": [
+        "shoush",
+        "south-terminal"
+      ],
+      "route": "خیابان خاوران و خیابان عباسی",
+      "fare_toman": 15000
+    },
+    {
+      "id": "taxi:shoush-razi",
+      "code": 13,
+      "name": "تاکسی شوش – رازی",
+      "name_en": "Shoush – Razi",
+      "stops": [
+        "shoush",
+        "razi"
+      ],
+      "route": "خیابان شوش از میدان شوش تا میدان رازی",
+      "fare_toman": 15000
+    },
+    {
+      "id": "taxi:moniriyeh-razi",
+      "code": 14,
+      "name": "تاکسی منیریه – رازی",
+      "name_en": "Moniriyeh – Razi",
+      "stops": [
+        "moniriyeh",
+        "razi"
+      ],
+      "route": "خیابان کارگر جنوبی از منیریه تا میدان رازی",
+      "fare_toman": 15000
+    },
+    {
+      "id": "taxi:emam-hossein-shohada",
+      "code": 16,
+      "name": "تاکسی امام حسین – شهدا",
+      "name_en": "Emam Hossein – Shohada",
+      "stops": [
+        "emam-hossein",
+        "shohada"
+      ],
+      "route": "خیابان ۱۷ شهریور از میدان امام حسین تا میدان شهدا",
+      "fare_toman": 15000
+    },
+    {
+      "id": "taxi:molavi-ghiam",
+      "code": 18,
+      "name": "تاکسی مولوی – قیام",
+      "name_en": "Molavi – Ghiyam",
+      "stops": [
+        "molavi",
+        "ghiam"
+      ],
+      "route": "خیابان مولوی از چهارراه مولوی تا میدان قیام",
+      "fare_toman": 15000
+    },
+    {
+      "id": "taxi:khavaran-khorasan",
+      "code": 19,
+      "name": "تاکسی خاوران – خراسان",
+      "name_en": "Khavaran – Khorasan",
+      "stops": [
+        "khavaran",
+        "khorasan"
+      ],
+      "route": "خیابان خاوران از میدان خاوران تا میدان خراسان",
+      "fare_toman": 20000
+    },
+    {
+      "id": "taxi:south-terminal-khavaran",
+      "code": 20,
+      "name": "تاکسی پایانه جنوب – خاوران",
+      "name_en": "South Terminal – Khavaran",
+      "stops": [
+        "south-terminal",
+        "khavaran"
+      ],
+      "route": "بزرگراه خاوران از پایانه جنوب تا میدان خاوران",
+      "fare_toman": 20000
+    },
+    {
+      "id": "taxi:337",
+      "code": 337,
+      "name": "تاکسی ونک – تجریش",
+      "name_en": "Taxi vank - tajrish",
+      "stops": [
+        "vank",
+        "tajrish"
+      ],
+      "route": "خیابان ولیعصر از میدان ونک تا میدان تجریش",
+      "fare_toman": 27000
+    },
+    {
+      "id": "taxi:339",
+      "code": 339,
+      "name": "تاکسی ونک – رسالت",
+      "name_en": "Taxi vank - resalat",
+      "stops": [
+        "vank",
+        "resalat"
+      ],
+      "route": "بزرگراه مدرس و بزرگراه رسالت",
+      "fare_toman": 38000
+    },
+    {
+      "id": "taxi:357",
+      "code": 357,
+      "name": "تاکسی ونک – هروی",
+      "name_en": "Taxi vank - horevi",
+      "stops": [
+        "vank",
+        "horevi"
+      ],
+      "route": "بزرگراه همت شرق و میدان هروی",
+      "fare_toman": 28500
+    },
+    {
+      "id": "taxi:326",
+      "code": 326,
+      "name": "تاکسی سیدخندان – ونک",
+      "name_en": "Taxi seyed-khandan - vank",
+      "stops": [
+        "seyed-khandan",
+        "vank"
+      ],
+      "route": "خیابان شریعتی و خیابان ولیعصر",
+      "fare_toman": 23000
+    },
+    {
+      "id": "taxi:647",
+      "code": 647,
+      "name": "تاکسی ونک – آرژانتین",
+      "name_en": "Taxi vank - argentine",
+      "stops": [
+        "vank",
+        "argentine"
+      ],
+      "route": "خیابان ولیعصر و خیابان بخارست",
+      "fare_toman": 15500
+    },
+    {
+      "id": "taxi:619",
+      "code": 619,
+      "name": "تاکسی فاطمی – ونک",
+      "name_en": "Taxi fatemi - vank",
+      "stops": [
+        "fatemi",
+        "vank"
+      ],
+      "route": "خیابان ولیعصر و خیابان فاطمی",
+      "fare_toman": 21500
+    },
+    {
+      "id": "taxi:625",
+      "code": 625,
+      "name": "تاکسی انقلاب – ونک",
+      "name_en": "Taxi enghelab - vank",
+      "stops": [
+        "enghelab",
+        "vank"
+      ],
+      "route": "خیابان کارگر شمالی و بزرگراه چمران",
+      "fare_toman": 32500
+    },
+    {
+      "id": "taxi:642",
+      "code": 642,
+      "name": "تاکسی ولیعصر – ونک",
+      "name_en": "Taxi valiasr - vank",
+      "stops": [
+        "valiasr",
+        "vank"
+      ],
+      "route": "خیابان ولیعصر از چهارراه ولیعصر تا میدان ونک",
+      "fare_toman": 27000
+    },
+    {
+      "id": "taxi:649",
+      "code": 649,
+      "name": "تاکسی ولیعصر – پونک",
+      "name_en": "Taxi valiasr - punak",
+      "stops": [
+        "valiasr",
+        "punak"
+      ],
+      "route": "بزرگراه چمران و بزرگراه اشرفی اصفهانی",
+      "fare_toman": 41000
+    },
+    {
+      "id": "taxi:651",
+      "code": 651,
+      "name": "تاکسی ولیعصر – صادقیه",
+      "name_en": "Taxi valiasr - sadeghiyeh",
+      "stops": [
+        "valiasr",
+        "sadeghiyeh"
+      ],
+      "route": "خیابان ولیعصر و بزرگراه جناح",
+      "fare_toman": 34000
+    },
+    {
+      "id": "taxi:549",
+      "code": 549,
+      "name": "تاکسی شهران – ونک",
+      "name_en": "Taxi shahran - vank",
+      "stops": [
+        "shahran",
+        "vank"
+      ],
+      "route": "بزرگراه اشرفی اصفهانی و بزرگراه همت",
+      "fare_toman": 43500
+    },
+    {
+      "id": "taxi:129",
+      "code": 129,
+      "name": "تاکسی تجریش – ولیعصر",
+      "name_en": "Taxi tajrish - valiasr",
+      "stops": [
+        "tajrish",
+        "valiasr"
+      ],
+      "route": "خیابان ولیعصر از تجریش تا میدان ولیعصر",
+      "fare_toman": 34000
+    },
+    {
+      "id": "taxi:121",
+      "code": 121,
+      "name": "تاکسی تجریش – آزادی",
+      "name_en": "Taxi tajrish - azadi",
+      "stops": [
+        "tajrish",
+        "azadi"
+      ],
+      "route": "خیابان ولیعصر و خیابان آزادی",
+      "fare_toman": 47500
+    },
+    {
+      "id": "taxi:148",
+      "code": 148,
+      "name": "تاکسی تجریش – نوبنیاد",
+      "name_en": "Taxi tajrish - nobonyad",
+      "stops": [
+        "tajrish",
+        "nobonyad"
+      ],
+      "route": "خیابان شریعتی و خیابان پاسداران",
+      "fare_toman": 19000
+    },
+    {
+      "id": "taxi:648",
+      "code": 648,
+      "name": "تاکسی انقلاب – تجریش",
+      "name_en": "Taxi enghelab - tajrish",
+      "stops": [
+        "enghelab",
+        "tajrish"
+      ],
+      "route": "خیابان انقلاب و خیابان ولیعصر تا تجریش",
+      "fare_toman": 37500
+    },
+    {
+      "id": "taxi:113",
+      "code": 113,
+      "name": "تاکسی نوبنیاد – هفتم تیر",
+      "name_en": "Taxi nobonyad - 7tir",
+      "stops": [
+        "nobonyad",
+        "7tir"
+      ],
+      "route": "بزرگراه صیاد شیرازی و خیابان شریعتی",
+      "fare_toman": 27000
+    },
+    {
+      "id": "taxi:126",
+      "code": 126,
+      "name": "تاکسی قدس – سیدخندان",
+      "name_en": "Taxi ghods - seyed-khandan",
+      "stops": [
+        "ghods",
+        "seyed-khandan"
+      ],
+      "route": "خیابان شریعتی و بزرگراه صیاد شیرازی",
+      "fare_toman": 28500
+    },
+    {
+      "id": "taxi:151",
+      "code": 151,
+      "name": "تاکسی قدس – مینی‌سیتی",
+      "name_en": "Taxi ghods - minicity",
+      "stops": [
+        "ghods",
+        "minicity"
+      ],
+      "route": "خیابان پاسداران و مینی‌سیتی",
+      "fare_toman": 23000
+    },
+    {
+      "id": "taxi:159",
+      "code": 159,
+      "name": "تاکسی مینی‌سیتی – نوبنیاد",
+      "name_en": "Taxi minicity - nobonyad",
+      "stops": [
+        "minicity",
+        "nobonyad"
+      ],
+      "route": "خیابان پاسداران و میدان نوبنیاد",
+      "fare_toman": 12000
+    },
+    {
+      "id": "taxi:444",
+      "code": 444,
+      "name": "تاکسی رسالت – قدس",
+      "name_en": "Taxi resalat - ghods",
+      "stops": [
+        "resalat",
+        "ghods"
+      ],
+      "route": "بزرگراه امام علی و خیابان شریعتی",
+      "fare_toman": 41000
+    },
+    {
+      "id": "taxi:612",
+      "code": 612,
+      "name": "تاکسی هفتم تیر – آرژانتین",
+      "name_en": "Taxi 7tir - argentine",
+      "stops": [
+        "7tir",
+        "argentine"
+      ],
+      "route": "خیابان بخارست و خیابان الوند",
+      "fare_toman": 16000
+    },
+    {
+      "id": "taxi:615",
+      "code": 615,
+      "name": "تاکسی هفتم تیر – امام حسین",
+      "name_en": "Taxi 7tir - emam-hossein",
+      "stops": [
+        "7tir",
+        "emam-hossein"
+      ],
+      "route": "خیابان بهشتی و خیابان مفتح",
+      "fare_toman": 15500
+    },
+    {
+      "id": "taxi:624",
+      "code": 624,
+      "name": "تاکسی انقلاب – هفتم تیر",
+      "name_en": "Taxi enghelab - 7tir",
+      "stops": [
+        "enghelab",
+        "7tir"
+      ],
+      "route": "خیابان انقلاب و خیابان کارگر",
+      "fare_toman": 17500
+    },
+    {
+      "id": "taxi:627",
+      "code": 627,
+      "name": "تاکسی هفتم تیر – آزادی",
+      "name_en": "Taxi 7tir - azadi",
+      "stops": [
+        "7tir",
+        "azadi"
+      ],
+      "route": "خیابان ولیعصر و خیابان آزادی",
+      "fare_toman": 31500
+    },
+    {
+      "id": "taxi:629",
+      "code": 629,
+      "name": "تاکسی هفتم تیر – شهدا",
+      "name_en": "Taxi 7tir - shohada",
+      "stops": [
+        "7tir",
+        "shohada"
+      ],
+      "route": "خیابان شریعتی و خیابان ۱۷ شهریور",
+      "fare_toman": 19500
+    },
+    {
+      "id": "taxi:641",
+      "code": 641,
+      "name": "تاکسی هفتم تیر – صادقیه",
+      "name_en": "Taxi 7tir - sadeghiyeh",
+      "stops": [
+        "7tir",
+        "sadeghiyeh"
+      ],
+      "route": "بلوار کشاورز و بزرگراه جناح",
+      "fare_toman": 34000
+    },
+    {
+      "id": "taxi:643",
+      "code": 643,
+      "name": "تاکسی هفتم تیر – فاطمی",
+      "name_en": "Taxi 7tir - fatemi",
+      "stops": [
+        "7tir",
+        "fatemi"
+      ],
+      "route": "خیابان شهید مطهری و خیابان فاطمی",
+      "fare_toman": 13500
+    },
+    {
+      "id": "taxi:584",
+      "code": 584,
+      "name": "تاکسی جنت‌آباد – سیدخندان",
+      "name_en": "Taxi jannat-abad - seyed-khandan",
+      "stops": [
+        "jannat-abad",
+        "seyed-khandan"
+      ],
+      "route": "بزرگراه همت و بزرگراه رسالت",
+      "fare_toman": 41000
+    },
+    {
+      "id": "taxi:712",
+      "code": 712,
+      "name": "تاکسی سیدخندان – انقلاب",
+      "name_en": "Taxi seyed-khandan - enghelab",
+      "stops": [
+        "seyed-khandan",
+        "enghelab"
+      ],
+      "route": "خیابان شریعتی و خیابان انقلاب",
+      "fare_toman": 28500
+    },
+    {
+      "id": "taxi:713",
+      "code": 713,
+      "name": "تاکسی سیدخندان – اشراق",
+      "name_en": "Taxi seyed-khandan - eshragh",
+      "stops": [
+        "seyed-khandan",
+        "eshragh"
+      ],
+      "route": "بزرگراه رسالت و بزرگراه باقری",
+      "fare_toman": 28500
+    },
+    {
+      "id": "taxi:714",
+      "code": 714,
+      "name": "تاکسی سیدخندان – رسالت",
+      "name_en": "Taxi seyed-khandan - resalat",
+      "stops": [
+        "seyed-khandan",
+        "resalat"
+      ],
+      "route": "بزرگراه رسالت",
+      "fare_toman": 16000
+    },
+    {
+      "id": "taxi:716",
+      "code": 716,
+      "name": "تاکسی سیدخندان – پونک",
+      "name_en": "Taxi seyed-khandan - punak",
+      "stops": [
+        "seyed-khandan",
+        "punak"
+      ],
+      "route": "بزرگراه همت و بزرگراه اشرفی اصفهانی",
+      "fare_toman": 36500
+    },
+    {
+      "id": "taxi:717",
+      "code": 717,
+      "name": "تاکسی سیدخندان – امام حسین",
+      "name_en": "Taxi seyed-khandan - emam-hossein",
+      "stops": [
+        "seyed-khandan",
+        "emam-hossein"
+      ],
+      "route": "خیابان شریعتی و خیابان ۱۷ شهریور",
+      "fare_toman": 21500
+    },
+    {
+      "id": "taxi:721",
+      "code": 721,
+      "name": "تاکسی سیدخندان – ولیعصر",
+      "name_en": "Taxi seyed-khandan - valiasr",
+      "stops": [
+        "seyed-khandan",
+        "valiasr"
+      ],
+      "route": "خیابان شریعتی و خیابان ولیعصر",
+      "fare_toman": 23500
+    },
+    {
+      "id": "taxi:731",
+      "code": 731,
+      "name": "تاکسی سیدخندان – نوبنیاد",
+      "name_en": "Taxi seyed-khandan - nobonyad",
+      "stops": [
+        "seyed-khandan",
+        "nobonyad"
+      ],
+      "route": "بزرگراه صیاد شیرازی و خیابان پاسداران",
+      "fare_toman": 23500
+    },
+    {
+      "id": "taxi:733",
+      "code": 733,
+      "name": "تاکسی سیدخندان – هفتم تیر",
+      "name_en": "Taxi seyed-khandan - 7tir",
+      "stops": [
+        "seyed-khandan",
+        "7tir"
+      ],
+      "route": "خیابان شریعتی و خیابان بهشتی",
+      "fare_toman": 17500
+    },
+    {
+      "id": "taxi:233",
+      "code": 233,
+      "name": "تاکسی صنعت – سیدخندان",
+      "name_en": "Taxi sanaat - seyed-khandan",
+      "stops": [
+        "sanaat",
+        "seyed-khandan"
+      ],
+      "route": "بزرگراه همت و بزرگراه رسالت",
+      "fare_toman": 34000
+    },
+    {
+      "id": "taxi:515",
+      "code": 515,
+      "name": "تاکسی صادقیه – گلوبندک",
+      "name_en": "Taxi sadeghiyeh - gholbndak",
+      "stops": [
+        "sadeghiyeh",
+        "gholbndak"
+      ],
+      "route": "بزرگراه جناح، خیابان آزادی و خیابان خیام",
+      "fare_toman": 41000
+    },
+    {
+      "id": "taxi:516",
+      "code": 516,
+      "name": "تاکسی جنت‌آباد – ولیعصر",
+      "name_en": "Taxi jannat-abad - valiasr",
+      "stops": [
+        "jannat-abad",
+        "valiasr"
+      ],
+      "route": "بزرگراه همت و خیابان ولیعصر",
+      "fare_toman": 41000
+    },
+    {
+      "id": "taxi:521",
+      "code": 521,
+      "name": "تاکسی صادقیه – جنت‌آباد",
+      "name_en": "Taxi sadeghiyeh - jannat-abad",
+      "stops": [
+        "sadeghiyeh",
+        "jannat-abad"
+      ],
+      "route": "بزرگراه اشرفی اصفهانی و بلوار جنت‌آباد",
+      "fare_toman": 21500
+    },
+    {
+      "id": "taxi:522",
+      "code": 522,
+      "name": "تاکسی صادقیه – شهران",
+      "name_en": "Taxi sadeghiyeh - shahran",
+      "stops": [
+        "sadeghiyeh",
+        "shahran"
+      ],
+      "route": "بزرگراه اشرفی اصفهانی و شهران",
+      "fare_toman": 27000
+    },
+    {
+      "id": "taxi:556",
+      "code": 556,
+      "name": "تاکسی صادقیه – پونک",
+      "name_en": "Taxi sadeghiyeh - punak",
+      "stops": [
+        "sadeghiyeh",
+        "punak"
+      ],
+      "route": "بزرگراه اشرفی اصفهانی و میدان پونک",
+      "fare_toman": 27000
+    },
+    {
+      "id": "taxi:572",
+      "code": 572,
+      "name": "تاکسی جنت‌آباد – ونک",
+      "name_en": "Taxi jannat-abad - vank",
+      "stops": [
+        "jannat-abad",
+        "vank"
+      ],
+      "route": "بزرگراه همت و خیابان ولیعصر",
+      "fare_toman": 36500
+    },
+    {
+      "id": "taxi:583",
+      "code": 583,
+      "name": "تاکسی جنت‌آباد – صنعت",
+      "name_en": "Taxi jannat-abad - sanaat",
+      "stops": [
+        "jannat-abad",
+        "sanaat"
+      ],
+      "route": "بزرگراه همت و میدان صنعت",
+      "fare_toman": 21500
+    },
+    {
+      "id": "taxi:238",
+      "code": 238,
+      "name": "تاکسی سازمان آب – صنعت",
+      "name_en": "Taxi sazman-ab - sanaat",
+      "stops": [
+        "sazman-ab",
+        "sanaat"
+      ],
+      "route": "بزرگراه اشرفی اصفهانی و بزرگراه همت",
+      "fare_toman": 21500
+    },
+    {
+      "id": "taxi:239",
+      "code": 239,
+      "name": "تاکسی سازمان آب – ونک",
+      "name_en": "Taxi sazman-ab - vank",
+      "stops": [
+        "sazman-ab",
+        "vank"
+      ],
+      "route": "بزرگراه اشرفی اصفهانی و بزرگراه همت",
+      "fare_toman": 36500
+    },
+    {
+      "id": "taxi:245",
+      "code": 245,
+      "name": "تاکسی صنعت – پونک",
+      "name_en": "Taxi sanaat - punak",
+      "stops": [
+        "sanaat",
+        "punak"
+      ],
+      "route": "بزرگراه اشرفی اصفهانی و میدان پونک",
+      "fare_toman": 20500
+    },
+    {
+      "id": "taxi:252",
+      "code": 252,
+      "name": "تاکسی صنعت – فاطمی",
+      "name_en": "Taxi sanaat - fatemi",
+      "stops": [
+        "sanaat",
+        "fatemi"
+      ],
+      "route": "بزرگراه چمران و خیابان فاطمی",
+      "fare_toman": 27000
+    },
+    {
+      "id": "taxi:253",
+      "code": 253,
+      "name": "تاکسی مرزداران – فاطمی",
+      "name_en": "Taxi saadat-abad - fatemi",
+      "stops": [
+        "saadat-abad",
+        "fatemi"
+      ],
+      "route": "بلوار مرزداران و بزرگراه چمران",
+      "fare_toman": 26000
+    },
+    {
+      "id": "taxi:254",
+      "code": 254,
+      "name": "تاکسی گیشا – فاطمی",
+      "name_en": "Taxi gisha - fatemi",
+      "stops": [
+        "gisha",
+        "fatemi"
+      ],
+      "route": "خیابان گیشا و خیابان فاطمی",
+      "fare_toman": 15000
+    },
+    {
+      "id": "taxi:258",
+      "code": 258,
+      "name": "تاکسی پونک – ونک",
+      "name_en": "Taxi punak - vank",
+      "stops": [
+        "punak",
+        "vank"
+      ],
+      "route": "بزرگراه اشرفی اصفهانی و بزرگراه همت",
+      "fare_toman": 34000
+    },
+    {
+      "id": "taxi:259",
+      "code": 259,
+      "name": "تاکسی صنعت – ونک",
+      "name_en": "Taxi sanaat - vank",
+      "stops": [
+        "sanaat",
+        "vank"
+      ],
+      "route": "بزرگراه همت و خیابان ولیعصر",
+      "fare_toman": 24500
+    },
+    {
+      "id": "taxi:291",
+      "code": 291,
+      "name": "تاکسی آزادی – ونک",
+      "name_en": "Taxi azadi - vank",
+      "stops": [
+        "azadi",
+        "vank"
+      ],
+      "route": "خیابان آزادی و خیابان ولیعصر",
+      "fare_toman": 41000
+    },
+    {
+      "id": "taxi:295",
+      "code": 295,
+      "name": "تاکسی آزادی – گیشا",
+      "name_en": "Taxi azadi - gisha",
+      "stops": [
+        "azadi",
+        "gisha"
+      ],
+      "route": "خیابان آزادی و خیابان گیشا",
+      "fare_toman": 16000
+    },
+    {
+      "id": "taxi:298",
+      "code": 298,
+      "name": "تاکسی آزادی – فاطمی",
+      "name_en": "Taxi azadi - fatemi",
+      "stops": [
+        "azadi",
+        "fatemi"
+      ],
+      "route": "خیابان آزادی و خیابان فاطمی",
+      "fare_toman": 27000
+    },
+    {
+      "id": "taxi:631",
+      "code": 631,
+      "name": "تاکسی انقلاب – آزادی",
+      "name_en": "Taxi enghelab - azadi",
+      "stops": [
+        "enghelab",
+        "azadi"
+      ],
+      "route": "خیابان انقلاب و خیابان آزادی",
+      "fare_toman": 11000
+    },
+    {
+      "id": "taxi:632",
+      "code": 632,
+      "name": "تاکسی انقلاب – صادقیه",
+      "name_en": "Taxi enghelab - sadeghiyeh",
+      "stops": [
+        "enghelab",
+        "sadeghiyeh"
+      ],
+      "route": "خیابان آزادی و بزرگراه جناح",
+      "fare_toman": 21500
+    },
+    {
+      "id": "taxi:614",
+      "code": 614,
+      "name": "تاکسی فاطمی – گلوبندک",
+      "name_en": "Taxi fatemi - gholbndak",
+      "stops": [
+        "fatemi",
+        "gholbndak"
+      ],
+      "route": "خیابان فاطمی و خیابان خیام",
+      "fare_toman": 21500
+    },
+    {
+      "id": "taxi:915",
+      "code": 915,
+      "name": "تاکسی آزادی – امام حسین",
+      "name_en": "Taxi azadi - emam-hossein",
+      "stops": [
+        "azadi",
+        "emam-hossein"
+      ],
+      "route": "خیابان آزادی و خیابان انقلاب",
+      "fare_toman": 27000
+    },
+    {
+      "id": "taxi:920",
+      "code": 920,
+      "name": "تاکسی آزادی – امام خمینی",
+      "name_en": "Taxi azadi - emam-khomeini",
+      "stops": [
+        "azadi",
+        "emam-khomeini"
+      ],
+      "route": "خیابان آزادی و خیابان خیام",
+      "fare_toman": 31500
+    },
+    {
+      "id": "taxi:1111",
+      "code": 1111,
+      "name": "تاکسی انقلاب – امام حسین",
+      "name_en": "Taxi enghelab - emam-hossein",
+      "stops": [
+        "enghelab",
+        "emam-hossein"
+      ],
+      "route": "خیابان انقلاب و میدان امام حسین",
+      "fare_toman": 12000
+    },
+    {
+      "id": "taxi:1113",
+      "code": 1113,
+      "name": "تاکسی انقلاب – پایانه جنوب",
+      "name_en": "Taxi enghelab - south-terminal",
+      "stops": [
+        "enghelab",
+        "south-terminal"
+      ],
+      "route": "خیابان انقلاب و خیابان شوش",
+      "fare_toman": 26000
+    },
+    {
+      "id": "taxi:1115",
+      "code": 1115,
+      "name": "تاکسی انقلاب – راه‌آهن",
+      "name_en": "Taxi enghelab - railway",
+      "stops": [
+        "enghelab",
+        "railway"
+      ],
+      "route": "خیابان انقلاب و خیابان کارگر",
+      "fare_toman": 19500
+    },
+    {
+      "id": "taxi:1123",
+      "code": 1123,
+      "name": "تاکسی انقلاب – گلوبندک",
+      "name_en": "Taxi enghelab - gholbndak",
+      "stops": [
+        "enghelab",
+        "gholbndak"
+      ],
+      "route": "خیابان انقلاب و خیابان خیام",
+      "fare_toman": 21500
+    },
+    {
+      "id": "taxi:1127",
+      "code": 1127,
+      "name": "تاکسی راه‌آهن – ونک",
+      "name_en": "Taxi railway - vank",
+      "stops": [
+        "railway",
+        "vank"
+      ],
+      "route": "خیابان ولیعصر از میدان راه‌آهن تا میدان ونک",
+      "fare_toman": 39500
+    },
+    {
+      "id": "taxi:1213",
+      "code": 1213,
+      "name": "تاکسی خراسان – گلوبندک",
+      "name_en": "Taxi khorasan - gholbndak",
+      "stops": [
+        "khorasan",
+        "gholbndak"
+      ],
+      "route": "خیابان ۱۷ شهریور و خیابان خیام",
+      "fare_toman": 16000
+    },
+    {
+      "id": "taxi:1214",
+      "code": 1214,
+      "name": "تاکسی امام خمینی – خراسان",
+      "name_en": "Taxi emam-khomeini - khorasan",
+      "stops": [
+        "emam-khomeini",
+        "khorasan"
+      ],
+      "route": "خیابان ۱۵ خرداد و خیابان ۱۷ شهریور",
+      "fare_toman": 16000
+    },
+    {
+      "id": "taxi:1219",
+      "code": 1219,
+      "name": "تاکسی شوش شرقی – مولوی",
+      "name_en": "Taxi shush-east - molavi",
+      "stops": [
+        "shush-east",
+        "molavi"
+      ],
+      "route": "خیابان شوش و خیابان مولوی",
+      "fare_toman": 11500
+    },
+    {
+      "id": "taxi:1221",
+      "code": 1221,
+      "name": "تاکسی شوش – امام حسین",
+      "name_en": "Taxi shoush - emam-hossein",
+      "stops": [
+        "shoush",
+        "emam-hossein"
+      ],
+      "route": "خیابان شوش و خیابان ۱۷ شهریور",
+      "fare_toman": 27000
+    },
+    {
+      "id": "taxi:1312",
+      "code": 1312,
+      "name": "تاکسی امام حسین – اشراق",
+      "name_en": "Taxi emam-hossein - eshragh",
+      "stops": [
+        "emam-hossein",
+        "eshragh"
+      ],
+      "route": "بزرگراه امام علی و بزرگراه باقری",
+      "fare_toman": 20500
+    },
+    {
+      "id": "taxi:1442",
+      "code": 1442,
+      "name": "تاکسی خراسان – امام حسین",
+      "name_en": "Taxi khorasan - emam-hossein",
+      "stops": [
+        "khorasan",
+        "emam-hossein"
+      ],
+      "route": "خیابان ۱۷ شهریور",
+      "fare_toman": 20500
+    },
+    {
+      "id": "taxi:1434",
+      "code": 1434,
+      "name": "تاکسی محلاتی – امام خمینی",
+      "name_en": "Taxi mahallati - emam-khomeini",
+      "stops": [
+        "mahallati",
+        "emam-khomeini"
+      ],
+      "route": "بزرگراه محلاتی و خیابان ۱۷ شهریور",
+      "fare_toman": 20500
+    },
+    {
+      "id": "taxi:1435",
+      "code": 1435,
+      "name": "تاکسی محلاتی – هفتم تیر",
+      "name_en": "Taxi mahallati - 7tir",
+      "stops": [
+        "mahallati",
+        "7tir"
+      ],
+      "route": "بزرگراه محلاتی و بزرگراه امام علی",
+      "fare_toman": 27000
+    },
+    {
+      "id": "taxi:417",
+      "code": 417,
+      "name": "تاکسی رسالت – نوبنیاد",
+      "name_en": "Taxi resalat - nobonyad",
+      "stops": [
+        "resalat",
+        "nobonyad"
+      ],
+      "route": "بزرگراه رسالت و بزرگراه صیاد شیرازی",
+      "fare_toman": 21500
+    },
+    {
+      "id": "taxi:421",
+      "code": 421,
+      "name": "تاکسی رسالت – هروی",
+      "name_en": "Taxi resalat - horevi",
+      "stops": [
+        "resalat",
+        "horevi"
+      ],
+      "route": "بزرگراه رسالت و خیابان هروی",
+      "fare_toman": 17500
+    },
+    {
+      "id": "taxi:442",
+      "code": 442,
+      "name": "تاکسی رسالت – صنعت",
+      "name_en": "Taxi resalat - sanaat",
+      "stops": [
+        "resalat",
+        "sanaat"
+      ],
+      "route": "بزرگراه رسالت و بزرگراه همت",
+      "fare_toman": 41000
+    },
+    {
+      "id": "taxi:456",
+      "code": 456,
+      "name": "تاکسی رسالت – ولیعصر",
+      "name_en": "Taxi resalat - valiasr",
+      "stops": [
+        "resalat",
+        "valiasr"
+      ],
+      "route": "بزرگراه رسالت و خیابان ولیعصر",
+      "fare_toman": 32500
+    },
+    {
+      "id": "taxi:455",
+      "code": 455,
+      "name": "تاکسی رسالت – آرژانتین",
+      "name_en": "Taxi resalat - argentine",
+      "stops": [
+        "resalat",
+        "argentine"
+      ],
+      "route": "بزرگراه رسالت و خیابان بهشتی",
+      "fare_toman": 20500
+    },
+    {
+      "id": "taxi:447",
+      "code": 447,
+      "name": "تاکسی رسالت – مینی‌سیتی",
+      "name_en": "Taxi resalat - minicity",
+      "stops": [
+        "resalat",
+        "minicity"
+      ],
+      "route": "بزرگراه امام علی و خیابان پاسداران",
+      "fare_toman": 23500
+    },
+    {
+      "id": "taxi:419",
+      "code": 419,
+      "name": "تاکسی اشراق – ونک",
+      "name_en": "Taxi eshragh - vank",
+      "stops": [
+        "eshragh",
+        "vank"
+      ],
+      "route": "بزرگراه باقری و بزرگراه همت",
+      "fare_toman": 47500
+    },
+    {
+      "id": "taxi:436",
+      "code": 436,
+      "name": "تاکسی اشراق – رسالت",
+      "name_en": "Taxi eshragh - resalat",
+      "stops": [
+        "eshragh",
+        "resalat"
+      ],
+      "route": "بزرگراه باقری و بزرگراه رسالت",
+      "fare_toman": 14000
+    },
+    {
+      "id": "taxi:1126",
+      "code": 1126,
+      "name": "تاکسی انقلاب – تهرانپارس",
+      "name_en": "Taxi enghelab - tehranpars",
+      "stops": [
+        "enghelab",
+        "tehranpars"
+      ],
+      "route": "خیابان انقلاب و بزرگراه باقری",
+      "fare_toman": 35500
+    }
+  ]
+}

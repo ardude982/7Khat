@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مسیریابی | هفت خط</title>
+<meta name="description" content="مسیریاب مترو تهران: ایستگاه مبدا و مقصد را انتخاب کنید و مسیر پیشنهادی، تعداد تعویض خط و زمان تقریبی سفر را ببینید.">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="stylesheet" href="assets/css/access.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+
+<div class="app" id="appRoot">
+  <header>
+    <div class="brand">
+      <div>
+        <h1><a href="index.html"><img class="brand-logo" src="assets/img/logo.png" alt="" width="28" height="28">هفت خط<span class="dot">.</span></a></h1>
+        <small>مسیریاب مترو تهران</small>
+      </div>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="تغییر پوسته"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    </div>
+    <div class="tabs-row">
+      <div class="tabs">
+        <button class="tab active" data-tab="plan" type="button">مسیریابی</button>
+        <button class="tab" data-tab="trip" id="tripTabBtn" type="button" disabled>در مسیر</button>
+        <button class="tab" data-tab="map3d" type="button">نقشه</button>
+        <button class="tab" data-tab="lines" type="button">خطوط</button>
+      </div>
+      <button class="help-btn" id="helpBtn" type="button" aria-label="راهنما">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+          <line x1="12" y1="17" x2="12.01" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="offline-note" id="offlineNote" role="status" hidden></div>
+
+  <main>
+    <section id="planSection" class="active">
+      <div class="field">
+        <label for="fromInput">از</label>
+        <div class="from-row">
+          <div class="input-wrap">
+            <input id="fromInput" autocomplete="off" placeholder="مثلاً امیرکبیر" />
+            <button type="button" class="clear-btn" id="fromClear" aria-label="پاک کردن"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+          </div>
+          <button type="button" class="locate-btn" id="locateBtn" aria-label="موقعیت من">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </button>
+        </div>
+        <div class="suggest" id="fromSuggest"></div>
+        <div class="locate-info" id="locateInfo" style="display:none">
+          <div class="locate-info-icon">i</div>
+          <div class="locate-info-text">
+            <div>نزدیک‌ترین ایستگاه: <b id="nearestName"></b></div>
+            <div class="dim">فاصله از شما: <span id="nearestDist"></span> متر</div>
+          </div>
+        </div>
+      </div>
+      <div class="swap-row">
+        <button class="swap-btn" id="swapBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v18"/><path d="m3 17 4 4 4-4"/><path d="M17 21V3"/><path d="m13 7 4-4 4 4"/></svg> جابه‌جایی</button>
+      </div>
+      <div class="field" style="margin-top:0;">
+        <label for="toInput">به</label>
+        <div class="input-wrap">
+          <input id="toInput" autocomplete="off" placeholder="مثلاً کهریزک" />
+          <button type="button" class="clear-btn" id="toClear" aria-label="پاک کردن"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        </div>
+        <div class="suggest" id="toSuggest"></div>
+      </div>
+
+      <div class="toggle-row">
+        <div class="toggle-text">
+          <b>سریع‌ترین مسیر</b>
+          <span>پیدا کردن سریع‌ترین مسیر یا مسیر با کمترین تغییر خط</span>
+        </div>
+        <button type="button" class="toggle-switch on" id="fastestToggle" aria-label="سریع‌ترین مسیر"></button>
+      </div>
+
+      <button class="go-btn" id="findBtn" type="button">پیدا کردن مسیر</button>
+      <div id="errorBox"></div>
+
+      <div id="resultBox"></div>
+    </section>
+
+    <section id="tripSection">
+      <div id="tripBox"></div>
+    </section>
+
+    <section id="linesSection">
+      <div class="lines-controls">
+        <label class="lines-select-label" for="linesModeSelect">نمایش خطوط</label>
+        <select id="linesModeSelect" class="lines-select" aria-label="انتخاب نوع خطوط">
+          <option value="metro">مترو</option>
+          <option value="brt">اتوبوس تندرو (BRT)</option>
+          <option value="bus">اتوبوس شهری</option>
+          <option value="taxi">تاکسی خطی</option>
+        </select>
+      </div>
+      <div class="fleet-chips" id="linesFleetChips"></div>
+      <div id="linesBrowser"></div>
+    </section>
+
+    <section id="map2dSection">
+      <div class="map2d-wrap" id="map2dWrap">
+        <div class="map2d-head">
+          <div class="map-view-switch" id="mapViewSwitch" role="group" aria-label="نمای نقشه">
+            <button type="button" class="map-view-btn active" id="mapView2dBtn">نقشه خطوط</button>
+            <button type="button" class="map-view-btn" id="mapView3dBtn">نقشه سه‌بعدی</button>
+          </div>
+          <h3>نقشه تهران</h3>
+          <div class="map2d-layers" id="map2dLayers" role="group" aria-label="لایه‌های نقشه">
+            <label><input type="checkbox" data-layer="metro" checked /> مترو</label>
+            <label><input type="checkbox" data-layer="brt" checked /> BRT</label>
+            <label><input type="checkbox" data-layer="taxi" checked /> تاکسی</label>
+            <label><input type="checkbox" data-layer="bus" /> اتوبوس</label>
+          </div>
+        </div>
+        <div class="map2d-canvas" id="map2dCanvas">
+          <img id="map2dBase" alt="" hidden draggable="false" />
+          <svg id="map2dSvg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="نقشه خطوط حمل‌ونقل عمومی تهران"></svg>
+          <div class="map2d-controls">
+            <button type="button" id="map2dZoomIn" aria-label="بزرگ‌نمایی">+</button>
+            <button type="button" id="map2dZoomOut" aria-label="کوچک‌نمایی">−</button>
+            <button type="button" id="map2dReset" aria-label="بازنشانی">⟲</button>
+          </div>
+          <div class="map2d-loading" id="map2dLoading">در حال آماده‌سازی نقشه…</div>
+          <div class="map2d-empty" id="map2dEmpty" hidden>لایه‌ای انتخاب نشده است. حداقل یک وسیله را روشن کنید.</div>
+        </div>
+        <div class="map2d-info" id="map2dInfo" hidden></div>
+        <div class="map-hint">برای جابه‌جایی بکشید و با دکمه‌ها بزرگ‌نمایی کنید. روی خط یا ایستگاه بزنید.</div>
+      </div>
+    </section>
+
+    <section id="map3dSection">
+      <div class="map3d-topbar">
+        <button type="button" class="map-view-btn" id="mapView2dBtnTop">نقشه خطوط</button>
+        <span>نمای سه‌بعدی مترو</span>
+      </div>
+      <div class="map3d-wrap" id="map3dWrap">
+        <div class="map3d-loading" id="map3dLoading">
+          <span>در حال بارگذاری نقشه سه‌بعدی…</span>
+        </div>
+        <div id="map3dRoot">
+<canvas id="gl" tabindex="0" aria-label="3D Tehran metro network"></canvas>
+		<div class="vignette"></div>
+		<div id="labels"></div>
+
+		<header class="brand">
+			<div class="eyebrow credit">
+				<a href="https://github.com/mostafa-kheibary/tehran-metro-data" target="_blank" rel="noopener noreferrer" class="credit-link">
+					<span>گراف شبکه، ساخته شده توسط mostafa-kheibary</span>
+					<svg class="gh-icon" viewBox="0 0 24 24" aria-hidden="true">
+						<path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.26.82-.577 0-.285-.01-1.04-.016-2.04-3.338.726-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.238 1.84 1.238 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.76-1.605-2.665-.303-5.467-1.333-5.467-5.932 0-1.31.468-2.382 1.236-3.222-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 3.003-.404c1.02.005 2.047.138 3.003.404 2.29-1.552 3.297-1.23 3.297-1.23.655 1.653.243 2.873.12 3.176.77.84 1.235 1.912 1.235 3.222 0 4.61-2.807 5.625-5.48 5.922.43.37.814 1.102.814 2.222 0 1.606-.014 2.898-.014 3.293 0 .32.216.694.825.576C20.565 21.796 24 17.298 24 12c0-6.63-5.37-12-12-12z"/>
+					</svg>
+				</a>
+			</div>
+			<h1 data-t="title"></h1>
+			<div class="stats" id="stats"></div>
+		</header>
+
+		<div class="tools">
+			<div class="search">
+				<svg viewBox="0 0 24 24" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+				<input id="q" type="search" autocomplete="off" spellcheck="false" />
+				<div class="results" id="results" role="listbox"></div>
+			</div>
+			<div class="toggles glass" id="toggles">
+				<button data-tg="trains" aria-pressed="true"></button>
+				<button data-tg="labels" aria-pressed="true"></button>
+				<button data-tg="rotate" aria-pressed="true"></button>
+			</div>
+		</div>
+
+		<aside id="side" class="glass hidden-panel" aria-live="polite"></aside>
+		<nav id="legend" class="glass"></nav>
+		<button id="panelToggle" type="button" aria-pressed="false" title="نمایش/مخفی کردن ایستگاه‌های مهم">
+			<svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+			<span>ایستگاه‌های مهم</span>
+		</button>
+
+		<!-- modes & modeHint removed -->
+
+		<div id="tip"></div>
+		<div id="loader"><div>Tehran Metro<span class="bar" style="display: block"><i></i></span></div></div>
+		<div id="fatal"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<div id="helpModalRoot"></div>
+<div class="toast" id="toast"></div>
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

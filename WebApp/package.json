@@ -1,0 +1,15 @@
+{
+  "name": "7-khat",
+  "private": true,
+  "version": "2.0.0",
+  "description": "7-Khat — Tehran public transport planner (metro, BRT, bus, shared taxi)",
+  "type": "module",
+  "scripts": {
+    "build:network": "node scripts/build-network.mjs",
+    "import:db": "node scripts/import-db.mjs",
+    "start": "node server/index.js",
+    "export:bus-transfers": "node scripts/export-bus-transfers.mjs",
+    "test": "node scripts/test-network.mjs && node scripts/test-bus.mjs"
+  },
+  "engines": { "node": ">=22.5" }
+}

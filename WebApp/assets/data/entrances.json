@@ -1,0 +1,2918 @@
+{
+ "schema": 2,
+ "updatedAt": "2026-12-20",
+ "coverage": [
+  "m7",
+  "interchanges"
+ ],
+ "notes": "ورودی‌های اولیه برای ایستگاه‌های خط ۷ و ایستگاه‌های تبادلی مترو. مختصات، راهنمای تعویض خط و خروجی سریع تقریبی است (source: seed-approx) و باید میدانی تأیید شود. گزارش‌های کاربران (وضعیت، نام محلی) در مرورگر ذخیره می‌شود.",
+ "stations": {
+  "m:Ahang": {
+   "center": {
+    "lat": 35.669532,
+    "lng": 51.473829
+   },
+   "entrances": [
+    {
+     "id": "m:Ahang:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.670062,
+     "lng": 51.473829,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی بزرگراه شهید محلاتی",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Ahang:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.669056,
+     "lng": 51.473829,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی بزرگراه شهید محلاتی، نزدیک خیابان آهنگ",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Basij": {
+   "center": {
+    "lat": 35.666748,
+    "lng": 51.490859
+   },
+   "entrances": [
+    {
+     "id": "m:Basij:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.667206,
+     "lng": 51.490859,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی محدوده بزرگراه بسیج",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Basij:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.666209,
+     "lng": 51.490859,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی بزرگراه بسیج، نزدیک افسریه",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Beryanak": {
+   "center": {
+    "lat": 35.673191,
+    "lng": 51.3808
+   },
+   "entrances": [
+    {
+     "id": "m:Beryanak:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.673541,
+     "lng": 51.3808,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی بزرگراه نواب",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Beryanak:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.672859,
+     "lng": 51.3808,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی بزرگراه نواب، نزدیک خیابان بریانک",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Boostan-e Goftegou": {
+   "center": {
+    "lat": 35.73256,
+    "lng": 51.382599
+   },
+   "entrances": [
+    {
+     "id": "m:Boostan-e Goftegou:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.732847,
+     "lng": 51.382599,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی بزرگراه شهید چمران",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Boostan-e Goftegou:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.732165,
+     "lng": 51.382599,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی بزرگراه شهید چمران، نزدیک جنب بوستان گفتگو",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Borj-e Milad-e Tehran": {
+   "center": {
+    "lat": 35.747707,
+    "lng": 51.378313
+   },
+   "entrances": [
+    {
+     "id": "m:Borj-e Milad-e Tehran:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.748264,
+     "lng": 51.378313,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی بزرگراه شهید حکیم",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Borj-e Milad-e Tehran:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.747132,
+     "lng": 51.378313,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی بزرگراه شهید حکیم، نزدیک ورودی برج میلاد",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Chehel Tan-e Doulab": {
+   "center": {
+    "lat": 35.667938,
+    "lng": 51.462569
+   },
+   "entrances": [
+    {
+     "id": "m:Chehel Tan-e Doulab:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.668199,
+     "lng": 51.462569,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی خیابان پیروزی",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Chehel Tan-e Doulab:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.667543,
+     "lng": 51.462569,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی خیابان پیروزی، نزدیک خیابان دولاب",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Daneshgah-e Tarbiat Modarres": {
+   "center": {
+    "lat": 35.724137,
+    "lng": 51.381302
+   },
+   "entrances": [
+    {
+     "id": "m:Daneshgah-e Tarbiat Modarres:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.724469,
+     "lng": 51.381302,
+     "side": "north",
+     "lines": [
+      "m6"
+     ],
+     "platforms": [
+      "خط ۶"
+     ],
+     "landmark": "ضلع شمالی بزرگراه جلال آل احمد",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Daneshgah-e Tarbiat Modarres:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.723688,
+     "lng": 51.381302,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی بزرگراه جلال آل احمد، نزدیک جنب دانشگاه تربیت مدرس",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Daneshgah-e Tarbiat Modarres:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.724137,
+     "lng": 51.381822,
+     "side": "east",
+     "lines": [
+      "m6",
+      "m7"
+     ],
+     "platforms": [
+      "خط ۶",
+      "خط ۷"
+     ],
+     "landmark": "جنب دانشگاه تربیت مدرس، ضلع شرقی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m6": {
+     "platform": "سکوی خط ۶، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۶ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m7": {
+     "platform": "سکوی خط ۷، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۷ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Darvazeh Dowlat": {
+   "center": {
+    "lat": 35.70178,
+    "lng": 51.42575
+   },
+   "entrances": [
+    {
+     "id": "m:Darvazeh Dowlat:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.702247,
+     "lng": 51.42575,
+     "side": "north",
+     "lines": [
+      "m1"
+     ],
+     "platforms": [
+      "خط ۱"
+     ],
+     "landmark": "ضلع شمالی خیابان انقلاب اسلامی",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Darvazeh Dowlat:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.701214,
+     "lng": 51.42575,
+     "side": "south",
+     "lines": [
+      "m4"
+     ],
+     "platforms": [
+      "خط ۴"
+     ],
+     "landmark": "ضلع جنوبی خیابان انقلاب اسلامی، نزدیک سعدی شمالی و شهید مفتح",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Darvazeh Dowlat:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.70178,
+     "lng": 51.426469,
+     "side": "east",
+     "lines": [
+      "m1",
+      "m4"
+     ],
+     "platforms": [
+      "خط ۱",
+      "خط ۴"
+     ],
+     "landmark": "سعدی شمالی و شهید مفتح، ضلع شرقی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m1": {
+     "platform": "سکوی خط ۱، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۱ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m4": {
+     "platform": "سکوی خط ۴، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۴ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Darvazeh Shemiran": {
+   "center": {
+    "lat": 35.699086,
+    "lng": 51.4377
+   },
+   "entrances": [
+    {
+     "id": "m:Darvazeh Shemiran:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.699625,
+     "lng": 51.4377,
+     "side": "north",
+     "lines": [
+      "m2"
+     ],
+     "platforms": [
+      "خط ۲"
+     ],
+     "landmark": "ضلع شمالی خیابان بهارستان",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Darvazeh Shemiran:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.698556,
+     "lng": 51.4377,
+     "side": "south",
+     "lines": [
+      "m4"
+     ],
+     "platforms": [
+      "خط ۴"
+     ],
+     "landmark": "ضلع جنوبی خیابان بهارستان، نزدیک میدان ابن سینا",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Darvazeh Shemiran:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.699086,
+     "lng": 51.438441,
+     "side": "east",
+     "lines": [
+      "m2",
+      "m4"
+     ],
+     "platforms": [
+      "خط ۲",
+      "خط ۴"
+     ],
+     "landmark": "میدان ابن سینا، ضلع شرقی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m2": {
+     "platform": "سکوی خط ۲، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۲ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m4": {
+     "platform": "سکوی خط ۴، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۴ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Emam Hossein": {
+   "center": {
+    "lat": 35.702216,
+    "lng": 51.445721
+   },
+   "entrances": [
+    {
+     "id": "m:Emam Hossein:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.702512,
+     "lng": 51.445721,
+     "side": "north",
+     "lines": [
+      "m2"
+     ],
+     "platforms": [
+      "خط ۲"
+     ],
+     "landmark": "میدان امام حسین (ع)",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Emam Hossein:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.701821,
+     "lng": 51.445721,
+     "side": "south",
+     "lines": [
+      "m6"
+     ],
+     "platforms": [
+      "خط ۶"
+     ],
+     "landmark": "ضلع جنوبی میدان امام حسین (ع)، نزدیک تقاطع خیابان انقلاب اسلامی و شهید مدنی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Emam Hossein:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.702216,
+     "lng": 51.446141,
+     "side": "east",
+     "lines": [
+      "m2",
+      "m6"
+     ],
+     "platforms": [
+      "خط ۲",
+      "خط ۶"
+     ],
+     "landmark": "تقاطع خیابان انقلاب اسلامی و شهید مدنی، ضلع شرقی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m2": {
+     "platform": "سکوی خط ۲، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۲ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m6": {
+     "platform": "سکوی خط ۶، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۶ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Emam Khomeini": {
+   "center": {
+    "lat": 35.685525,
+    "lng": 51.419885
+   },
+   "entrances": [
+    {
+     "id": "m:Emam Khomeini:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.6861,
+     "lng": 51.419885,
+     "side": "north",
+     "lines": [
+      "m1"
+     ],
+     "platforms": [
+      "خط ۱"
+     ],
+     "landmark": "میدان امام خمینی (ره)",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Emam Khomeini:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.68504,
+     "lng": 51.419885,
+     "side": "south",
+     "lines": [
+      "m2"
+     ],
+     "platforms": [
+      "خط ۲"
+     ],
+     "landmark": "ضلع جنوبی میدان امام خمینی (ره)",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Emam Khomeini:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.685525,
+     "lng": 51.420659,
+     "side": "east",
+     "lines": [
+      "m1",
+      "m2"
+     ],
+     "platforms": [
+      "خط ۱",
+      "خط ۲"
+     ],
+     "landmark": "ضلع شرقی میدان امام خمینی (ره)",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m1": {
+     "platform": "سکوی خط ۱، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۱ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m2": {
+     "platform": "سکوی خط ۲، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۲ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Eram-e Sabz": {
+   "center": {
+    "lat": 35.717797,
+    "lng": 51.30179
+   },
+   "entrances": [
+    {
+     "id": "m:Eram-e Sabz:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.718327,
+     "lng": 51.30179,
+     "side": "north",
+     "lines": [
+      "m4"
+     ],
+     "platforms": [
+      "خط ۴"
+     ],
+     "landmark": "ضلع شمالی ارم سبز",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Eram-e Sabz:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.717222,
+     "lng": 51.30179,
+     "side": "south",
+     "lines": [
+      "m5"
+     ],
+     "platforms": [
+      "خط ۵"
+     ],
+     "landmark": "ضلع جنوبی ارم سبز",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Eram-e Sabz:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.717797,
+     "lng": 51.302631,
+     "side": "east",
+     "lines": [
+      "m4",
+      "m5"
+     ],
+     "platforms": [
+      "خط ۴",
+      "خط ۵"
+     ],
+     "landmark": "ضلع شرقی ارم سبز",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m4": {
+     "platform": "سکوی خط ۴، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۴ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m5": {
+     "platform": "سکوی خط ۵، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۵ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Helal Ahmar": {
+   "center": {
+    "lat": 35.66801,
+    "lng": 51.387585
+   },
+   "entrances": [
+    {
+     "id": "m:Helal Ahmar:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.667642,
+     "lng": 51.387585,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی خیابان کارگر جنوبی",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Helal Ahmar:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.668342,
+     "lng": 51.387585,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی خیابان کارگر جنوبی، نزدیک میدان رازی (گمرک)",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Komeyl": {
+   "center": {
+    "lat": 35.680503,
+    "lng": 51.379828
+   },
+   "entrances": [
+    {
+     "id": "m:Komeyl:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.679991,
+     "lng": 51.379828,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی محدوده بزرگراه شهیدنواب صفوی با جنوب خیابان کمیل",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Komeyl:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.681123,
+     "lng": 51.379828,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی بزرگراه شهیدنواب صفوی با جنوب خیابان کمیل",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Mahdiyeh": {
+   "center": {
+    "lat": 35.667066,
+    "lng": 51.39929
+   },
+   "entrances": [
+    {
+     "id": "m:Mahdiyeh:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.667362,
+     "lng": 51.39929,
+     "side": "north",
+     "lines": [
+      "m3"
+     ],
+     "platforms": [
+      "خط ۳"
+     ],
+     "landmark": "تقاطع خیابان مولوی و خیابان ولیعصر",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Mahdiyeh:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.666671,
+     "lng": 51.39929,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی تقاطع خیابان مولوی و خیابان ولیعصر، نزدیک مهدیه تهران",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Mahdiyeh:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.667066,
+     "lng": 51.399865,
+     "side": "east",
+     "lines": [
+      "m3",
+      "m7"
+     ],
+     "platforms": [
+      "خط ۳",
+      "خط ۷"
+     ],
+     "landmark": "مهدیه تهران، ضلع شرقی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m3": {
+     "platform": "سکوی خط ۳، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۳ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m7": {
+     "platform": "سکوی خط ۷، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۷ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Meydan-e Ghiyam": {
+   "center": {
+    "lat": 35.670005,
+    "lng": 51.437324
+   },
+   "entrances": [
+    {
+     "id": "m:Meydan-e Ghiyam:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.670517,
+     "lng": 51.437324,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "میدان قیام",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Meydan-e Ghiyam:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.669457,
+     "lng": 51.437324,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی میدان قیام",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Meydan-e Hazrat-e Vali Asr": {
+   "center": {
+    "lat": 35.712026,
+    "lng": 51.407869
+   },
+   "entrances": [
+    {
+     "id": "m:Meydan-e Hazrat-e Vali Asr:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.712349,
+     "lng": 51.407869,
+     "side": "north",
+     "lines": [
+      "m3"
+     ],
+     "platforms": [
+      "خط ۳"
+     ],
+     "landmark": "ضلع شمالی خیابان ولیعصر",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Meydan-e Hazrat-e Vali Asr:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.711748,
+     "lng": 51.407869,
+     "side": "south",
+     "lines": [
+      "m6"
+     ],
+     "platforms": [
+      "خط ۶"
+     ],
+     "landmark": "ضلع جنوبی خیابان ولیعصر، نزدیک میدان ولیعصر",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Meydan-e Hazrat-e Vali Asr:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.712026,
+     "lng": 51.4083,
+     "side": "east",
+     "lines": [
+      "m3",
+      "m6"
+     ],
+     "platforms": [
+      "خط ۳",
+      "خط ۶"
+     ],
+     "landmark": "میدان ولیعصر، ضلع شرقی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m3": {
+     "platform": "سکوی خط ۳، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۳ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m6": {
+     "platform": "سکوی خط ۶، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۶ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Meydan-e Ketab": {
+   "center": {
+    "lat": 35.777307,
+    "lng": 51.355488
+   },
+   "entrances": [
+    {
+     "id": "m:Meydan-e Ketab:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.777783,
+     "lng": 51.355488,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی سعادت آباد",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Meydan-e Ketab:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.776714,
+     "lng": 51.355488,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی سعادت آباد، نزدیک میدان کتاب",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Meydan-e Mohammadiyeh": {
+   "center": {
+    "lat": 35.668233,
+    "lng": 51.416006
+   },
+   "entrances": [
+    {
+     "id": "m:Meydan-e Mohammadiyeh:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.668673,
+     "lng": 51.416006,
+     "side": "north",
+     "lines": [
+      "m1"
+     ],
+     "platforms": [
+      "خط ۱"
+     ],
+     "landmark": "میدان محمدیه(اعدام)",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Meydan-e Mohammadiyeh:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.667649,
+     "lng": 51.416006,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی میدان محمدیه(اعدام)، نزدیک خیابان خیام و مولوی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Meydan-e Mohammadiyeh:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.668233,
+     "lng": 51.416703,
+     "side": "east",
+     "lines": [
+      "m1",
+      "m7"
+     ],
+     "platforms": [
+      "خط ۱",
+      "خط ۷"
+     ],
+     "landmark": "خیابان خیام و مولوی، ضلع شرقی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m1": {
+     "platform": "سکوی خط ۱، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۱ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m7": {
+     "platform": "سکوی خط ۷، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۷ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Meydan-e San'at": {
+   "center": {
+    "lat": 35.754471,
+    "lng": 51.367396
+   },
+   "entrances": [
+    {
+     "id": "m:Meydan-e San'at:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.755046,
+     "lng": 51.367396,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی میدان صنعت",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Meydan-e San'at:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.753815,
+     "lng": 51.367396,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی میدان صنعت",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Meydan-e Shohada": {
+   "center": {
+    "lat": 35.690468,
+    "lng": 51.447574
+   },
+   "entrances": [
+    {
+     "id": "m:Meydan-e Shohada:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.690989,
+     "lng": 51.447574,
+     "side": "north",
+     "lines": [
+      "m4"
+     ],
+     "platforms": [
+      "خط ۴"
+     ],
+     "landmark": "ضلع شمالی خیابان پیروزی",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Meydan-e Shohada:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.689821,
+     "lng": 51.447574,
+     "side": "south",
+     "lines": [
+      "m6"
+     ],
+     "platforms": [
+      "خط ۶"
+     ],
+     "landmark": "ضلع جنوبی خیابان پیروزی، نزدیک 17 شهریور",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Meydan-e Shohada:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.690468,
+     "lng": 51.44837,
+     "side": "east",
+     "lines": [
+      "m4",
+      "m6"
+     ],
+     "platforms": [
+      "خط ۴",
+      "خط ۶"
+     ],
+     "landmark": "17 شهریور، ضلع شرقی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m4": {
+     "platform": "سکوی خط ۴، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۴ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m6": {
+     "platform": "سکوی خط ۶، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۶ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Modafean-e Salamat": {
+   "center": {
+    "lat": 35.706679,
+    "lng": 51.377344
+   },
+   "entrances": [
+    {
+     "id": "m:Modafean-e Salamat:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.707254,
+     "lng": 51.377344,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی خیابان ستارخان",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Modafean-e Salamat:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.706149,
+     "lng": 51.377344,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی خیابان ستارخان، نزدیک جنب بیمارستان امام خمینی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Mowlavi": {
+   "center": {
+    "lat": 35.668182,
+    "lng": 51.416013
+   },
+   "entrances": [
+    {
+     "id": "m:Mowlavi:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.668676,
+     "lng": 51.416013,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی خیابان مولوی",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Mowlavi:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.667562,
+     "lng": 51.416013,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی خیابان مولوی، نزدیک چهارراه مولوی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Roudaki": {
+   "center": {
+    "lat": 35.687618,
+    "lng": 51.379088
+   },
+   "entrances": [
+    {
+     "id": "m:Roudaki:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.68804,
+     "lng": 51.379088,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی بزرگراه نواب",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Roudaki:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.687304,
+     "lng": 51.379088,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی بزرگراه نواب، نزدیک خیابان رودکی (سلسبیل)",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Shademan": {
+   "center": {
+    "lat": 35.700665,
+    "lng": 51.363505
+   },
+   "entrances": [
+    {
+     "id": "m:Shademan:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.701195,
+     "lng": 51.363505,
+     "side": "north",
+     "lines": [
+      "m2"
+     ],
+     "platforms": [
+      "خط ۲"
+     ],
+     "landmark": "تقاطع خیابان های آزادی و آذربایجان",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Shademan:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.700117,
+     "lng": 51.363505,
+     "side": "south",
+     "lines": [
+      "m4"
+     ],
+     "platforms": [
+      "خط ۴"
+     ],
+     "landmark": "ضلع جنوبی تقاطع خیابان های آزادی و آذربایجان",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Shademan:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.700665,
+     "lng": 51.364191,
+     "side": "east",
+     "lines": [
+      "m2",
+      "m4"
+     ],
+     "platforms": [
+      "خط ۲",
+      "خط ۴"
+     ],
+     "landmark": "ضلع شرقی تقاطع خیابان های آزادی و آذربایجان",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m2": {
+     "platform": "سکوی خط ۲، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۲ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m4": {
+     "platform": "سکوی خط ۴، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۴ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Shahid Beheshti": {
+   "center": {
+    "lat": 35.730966,
+    "lng": 51.427073
+   },
+   "entrances": [
+    {
+     "id": "m:Shahid Beheshti:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.731227,
+     "lng": 51.427073,
+     "side": "north",
+     "lines": [
+      "m1"
+     ],
+     "platforms": [
+      "خط ۱"
+     ],
+     "landmark": "تقاطع خیابان های شهید بهشتی و شهید مفتح",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Shahid Beheshti:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.73067,
+     "lng": 51.427073,
+     "side": "south",
+     "lines": [
+      "m3"
+     ],
+     "platforms": [
+      "خط ۳"
+     ],
+     "landmark": "ضلع جنوبی تقاطع خیابان های شهید بهشتی و شهید مفتح",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Shahid Beheshti:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.730966,
+     "lng": 51.427482,
+     "side": "east",
+     "lines": [
+      "m1",
+      "m3"
+     ],
+     "platforms": [
+      "خط ۱",
+      "خط ۳"
+     ],
+     "landmark": "ضلع شرقی تقاطع خیابان های شهید بهشتی و شهید مفتح",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m1": {
+     "platform": "سکوی خط ۱، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۱ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m3": {
+     "platform": "سکوی خط ۳، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۳ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Shahid Dadman": {
+   "center": {
+    "lat": 35.767048,
+    "lng": 51.366129
+   },
+   "entrances": [
+    {
+     "id": "m:Shahid Dadman:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.767048,
+     "lng": 51.365775,
+     "side": "west",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع غربی شهرک غرب",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Shahid Dadman:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.767048,
+     "lng": 51.366528,
+     "side": "east",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شرقی شهرک غرب، نزدیک بلوار شهید دادمان",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Shahid Navab Safavi": {
+   "center": {
+    "lat": 35.694462,
+    "lng": 51.379233
+   },
+   "entrances": [
+    {
+     "id": "m:Shahid Navab Safavi:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.69501,
+     "lng": 51.379233,
+     "side": "north",
+     "lines": [
+      "m2"
+     ],
+     "platforms": [
+      "خط ۲"
+     ],
+     "landmark": "تقاطع بزرگراه شهید نواب صفوی و خیابان آذربایجان",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Shahid Navab Safavi:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.693914,
+     "lng": 51.379233,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی تقاطع بزرگراه شهید نواب صفوی و خیابان آذربایجان",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Shahid Navab Safavi:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.694462,
+     "lng": 51.379886,
+     "side": "east",
+     "lines": [
+      "m2",
+      "m7"
+     ],
+     "platforms": [
+      "خط ۲",
+      "خط ۷"
+     ],
+     "landmark": "ضلع شرقی تقاطع بزرگراه شهید نواب صفوی و خیابان آذربایجان",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m2": {
+     "platform": "سکوی خط ۲، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۲ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m7": {
+     "platform": "سکوی خط ۷، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۷ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Shohada-ye Haftom-e Tir": {
+   "center": {
+    "lat": 35.715324,
+    "lng": 51.426272
+   },
+   "entrances": [
+    {
+     "id": "m:Shohada-ye Haftom-e Tir:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.715872,
+     "lng": 51.426272,
+     "side": "north",
+     "lines": [
+      "m1"
+     ],
+     "platforms": [
+      "خط ۱"
+     ],
+     "landmark": "میدان هفت تیر",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Shohada-ye Haftom-e Tir:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.714776,
+     "lng": 51.426272,
+     "side": "south",
+     "lines": [
+      "m6"
+     ],
+     "platforms": [
+      "خط ۶"
+     ],
+     "landmark": "ضلع جنوبی میدان هفت تیر",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Shohada-ye Haftom-e Tir:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.715324,
+     "lng": 51.427024,
+     "side": "east",
+     "lines": [
+      "m1",
+      "m6"
+     ],
+     "platforms": [
+      "خط ۱",
+      "خط ۶"
+     ],
+     "landmark": "ضلع شرقی میدان هفت تیر",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m1": {
+     "platform": "سکوی خط ۱، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۱ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m6": {
+     "platform": "سکوی خط ۶، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۶ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Shohada-ye Hefdah-e Shahrivar": {
+   "center": {
+    "lat": 35.668383,
+    "lng": 51.445417
+   },
+   "entrances": [
+    {
+     "id": "m:Shohada-ye Hefdah-e Shahrivar:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.668751,
+     "lng": 51.445417,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی خیابان ۱۷ شهریور",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "open"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Shohada-ye Hefdah-e Shahrivar:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.667925,
+     "lng": 51.445417,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی خیابان ۱۷ شهریور، نزدیک خیابان امیرکبیر",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Teatr-e Shahr": {
+   "center": {
+    "lat": 35.701156,
+    "lng": 51.405342
+   },
+   "entrances": [
+    {
+     "id": "m:Teatr-e Shahr:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.701731,
+     "lng": 51.405342,
+     "side": "north",
+     "lines": [
+      "m3"
+     ],
+     "platforms": [
+      "خط ۳"
+     ],
+     "landmark": "ضلع شمالی خیابان انقلاب اسلامی",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Teatr-e Shahr:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.700527,
+     "lng": 51.405342,
+     "side": "south",
+     "lines": [
+      "m4"
+     ],
+     "platforms": [
+      "خط ۴"
+     ],
+     "landmark": "ضلع جنوبی خیابان انقلاب اسلامی، نزدیک چهارراه ولیعصر(عج)",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Teatr-e Shahr:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.701156,
+     "lng": 51.406161,
+     "side": "east",
+     "lines": [
+      "m3",
+      "m4"
+     ],
+     "platforms": [
+      "خط ۳",
+      "خط ۴"
+     ],
+     "landmark": "چهارراه ولیعصر(عج)، ضلع شرقی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m3": {
+     "platform": "سکوی خط ۳، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۳ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m4": {
+     "platform": "سکوی خط ۴، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۴ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Tehran (Sadeghiyeh)": {
+   "center": {
+    "lat": 35.717577,
+    "lng": 51.330962
+   },
+   "entrances": [
+    {
+     "id": "m:Tehran (Sadeghiyeh):e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.717918,
+     "lng": 51.330962,
+     "side": "north",
+     "lines": [
+      "m2"
+     ],
+     "platforms": [
+      "خط ۲"
+     ],
+     "landmark": "ضلع شمالی بزرگراه محمد علی جناح",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Tehran (Sadeghiyeh):e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.717173,
+     "lng": 51.330962,
+     "side": "south",
+     "lines": [
+      "m5"
+     ],
+     "platforms": [
+      "خط ۵"
+     ],
+     "landmark": "ضلع جنوبی بزرگراه محمد علی جناح، نزدیک خیابان سازمان آب",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Tehran (Sadeghiyeh):e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.717577,
+     "lng": 51.331416,
+     "side": "east",
+     "lines": [
+      "m2",
+      "m5"
+     ],
+     "platforms": [
+      "خط ۲",
+      "خط ۵"
+     ],
+     "landmark": "خیابان سازمان آب، ضلع شرقی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m2": {
+     "platform": "سکوی خط ۲، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۲ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m5": {
+     "platform": "سکوی خط ۵، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۵ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Towhid": {
+   "center": {
+    "lat": 35.700853,
+    "lng": 51.378564
+   },
+   "entrances": [
+    {
+     "id": "m:Towhid:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.701293,
+     "lng": 51.378564,
+     "side": "north",
+     "lines": [
+      "m4"
+     ],
+     "platforms": [
+      "خط ۴"
+     ],
+     "landmark": "ضلع شمالی خیابان آزادی",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "open",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Towhid:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.700215,
+     "lng": 51.378564,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی خیابان آزادی، نزدیک شمال شرقی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Towhid:e3",
+     "name": "ورودی ۳",
+     "type": "secondary",
+     "lat": 35.700853,
+     "lng": 51.379383,
+     "side": "east",
+     "lines": [
+      "m4",
+      "m7"
+     ],
+     "platforms": [
+      "خط ۴",
+      "خط ۷"
+     ],
+     "landmark": "شمال شرقی، ضلع شرقی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "transfers": {
+    "m4": {
+     "platform": "سکوی خط ۴، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۴ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    },
+    "m7": {
+     "platform": "سکوی خط ۷، ضلع شمالی سالن",
+     "corridor": "از سالن اصلی، مسیر تابلوی خط ۷ را دنبال کنید",
+     "car": "نزدیک واگن‌های میانی بایستید تا به پله تعویض خط نزدیک‌تر باشید",
+     "source": "seed-approx",
+     "verifiedAt": null
+    }
+   },
+   "carTip": "برای تعویض سریع‌تر، نزدیک واگن‌های میانی بایستید؛ واگن بانوان در انتهای قطار است."
+  },
+  "m:Varzeshgah-e Takhti": {
+   "center": {
+    "lat": 35.670829,
+    "lng": 51.508352
+   },
+   "entrances": [
+    {
+     "id": "m:Varzeshgah-e Takhti:e1",
+     "name": "ورودی ۱",
+     "type": "main",
+     "lat": 35.671332,
+     "lng": 51.508352,
+     "side": "north",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع شمالی بزرگراه بسیج",
+     "localAlias": "",
+     "fastExit": true,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "open"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    },
+    {
+     "id": "m:Varzeshgah-e Takhti:e2",
+     "name": "ورودی ۲",
+     "type": "secondary",
+     "lat": 35.670236,
+     "lng": 51.508352,
+     "side": "south",
+     "lines": [
+      "m7"
+     ],
+     "platforms": [
+      "خط ۷"
+     ],
+     "landmark": "ضلع جنوبی بزرگراه بسیج، نزدیک جنب ورزشگاه تختی",
+     "localAlias": "",
+     "fastExit": false,
+     "accessibility": {
+      "elevator": "unknown",
+      "escalator": "unknown",
+      "wheelchair": "unknown"
+     },
+     "meta": {
+      "source": "seed-approx",
+      "verifiedAt": null,
+      "notes": "مختصات تقریبی بر اساس مرکز ایستگاه و نشانی؛ وضعیت دسترسی از فهرست امکانات ایستگاه. نیاز به تأیید میدانی."
+     }
+    }
+   ],
+   "carTip": "برای خروج سریع‌تر، واگن‌های میانی را انتخاب کنید؛ واگن بانوان در انتهای قطار است."
+  }
+ }
+}

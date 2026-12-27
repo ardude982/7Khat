@@ -1,0 +1,23 @@
+:root{
+  --yellow:#ffd400;
+  --ink:#0b0b0b;
+  --paper:#ffffff;
+  --page:#f7f5ef;
+  --soft:#efebe1;
+  --muted:#5c5a52;
+  --rule:#e2ded2;
+  --danger:#8c1d18;
+  --font:"Vazirmatn","Tahoma",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;
+
+  --night:#08090b;
+  --night-2:#0b0d10;
+  --panel:#12151a;
+  --panel-2:#171b21;
+  --panel-line:#272c34;
+  --night-text:#f4f2ea;
+  --night-dim:#b3afa3;
+  --night-faint:#8a8578;
+  --grad-yellow:linear-gradient(135deg,#ffe977 0%,#ffd400 45%,#f2b705 100%);
+  --grad-soft:linear-gradient(180deg,#14171d 0%,#0e1115 100%);
+}

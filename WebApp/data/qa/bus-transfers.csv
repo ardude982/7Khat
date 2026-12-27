@@ -1,0 +1,755 @@
+from,to,meters,source
+bus:1001,brt:2550,52,distance:bus-rail
+bus:1003,brt:2550,61,distance:bus-rail
+bus:1006,brt:1730,30,distance:bus-rail
+bus:1008,brt:2570,62,distance:bus-rail
+bus:1009,brt:2560,61,distance:bus-rail
+bus:1010,brt:2070,71,distance:bus-rail
+bus:1011,brt:2560,26,distance:bus-rail
+bus:1019,brt:2620,14,distance:bus-rail
+bus:1029,brt:2590,61,distance:bus-rail
+bus:1032,brt:2570,67,distance:bus-rail
+bus:1039,brt:2610,36,distance:bus-rail
+bus:1072,brt:2560,65,distance:bus-rail
+bus:1076,m:Shahid Mahallati,107,distance:bus-rail
+bus:1080,brt:2610,60,distance:bus-rail
+bus:1082,brt:2620,26,distance:bus-rail
+bus:1084,brt:2550,7,distance:bus-rail
+bus:1086,brt:2560,33,distance:bus-rail
+bus:1088,brt:2580,34,distance:bus-rail
+bus:1090,brt:2590,147,distance:bus-rail
+bus:1091,brt:1730,7,distance:bus-rail
+bus:1093,brt:1740,58,distance:bus-rail
+bus:1095,brt:1740,34,distance:bus-rail
+bus:1097,brt:1750,8,distance:bus-rail
+bus:1099,brt:1750,4,distance:bus-rail
+bus:1100,m:Shahid Mahallati,103,distance:bus-rail
+bus:1104,brt:1730,90,distance:bus-rail
+bus:1113,brt:2070,61,distance:bus-rail
+bus:1116,brt:2730,60,distance:bus-rail
+bus:1117,brt:1100,95,distance:bus-rail
+bus:1120,m:Ayatollah Taleghani,75,distance:bus-rail
+bus:1131,m:Shahid Sadr,114,distance:bus-rail
+bus:1132,m:Nobonyad,165,distance:bus-rail
+bus:1133,m:Shahid Sadr,11,distance:bus-rail
+bus:1134,m:Nobonyad,79,distance:bus-rail
+bus:1135,brt:2080,30,distance:bus-rail
+bus:1137,brt:2080,39,distance:bus-rail
+bus:1139,brt:2090,77,distance:bus-rail
+bus:1141,brt:2090,110,distance:bus-rail
+bus:1143,brt:2100,37,distance:bus-rail
+bus:1145,brt:2100,54,distance:bus-rail
+bus:1147,brt:2110,17,distance:bus-rail
+bus:1149,brt:2110,63,distance:bus-rail
+bus:1151,brt:2120,75,distance:bus-rail
+bus:1153,brt:2120,54,distance:bus-rail
+bus:1170,brt:2550,68,distance:bus-rail
+bus:1172,brt:2070,124,distance:bus-rail
+bus:1182,m:Chehel Tan-e Doulab,90,distance:bus-rail
+bus:1204,brt:2590,25,distance:bus-rail
+bus:1219,brt:2640,42,distance:bus-rail
+bus:1233,brt:1740,95,distance:bus-rail
+bus:1237,m:Aghdasiyeh,19,distance:bus-rail
+bus:1239,m:Aghdasiyeh,56,distance:bus-rail
+bus:1272,brt:2890,17,distance:bus-rail
+bus:1330,brt:1990,61,distance:bus-rail
+bus:1335,m:Shahid Mahallati,66,distance:bus-rail
+bus:1465,brt:2580,56,distance:bus-rail
+bus:1469,m:Tajrish,68,distance:bus-rail
+bus:1471,m:Tajrish,53,distance:bus-rail
+bus:1477,brt:2070,41,distance:bus-rail
+bus:1479,brt:2070,52,distance:bus-rail
+bus:1481,brt:2070,38,distance:bus-rail
+bus:1483,brt:1730,9,distance:bus-rail
+bus:1499,brt:1730,78,distance:bus-rail
+bus:1501,brt:1760,5,distance:bus-rail
+bus:1503,brt:1760,7,distance:bus-rail
+bus:1505,brt:1770,4,distance:bus-rail
+bus:1507,brt:1770,7,distance:bus-rail
+bus:1509,brt:1780,3,distance:bus-rail
+bus:1511,brt:1780,6,distance:bus-rail
+bus:1513,brt:1790,3,distance:bus-rail
+bus:1515,brt:1790,28,distance:bus-rail
+bus:1525,brt:1800,37,distance:bus-rail
+bus:1527,brt:1800,24,distance:bus-rail
+bus:1529,m:Modafean-e Salamat,17,distance:bus-rail
+bus:1531,brt:1810,98,distance:bus-rail
+bus:1533,brt:1820,46,distance:bus-rail
+bus:1537,m:Meydan-e San'at,112,distance:bus-rail
+bus:1539,m:Meydan-e San'at,81,distance:bus-rail
+bus:1574,m:Towhid,107,distance:bus-rail
+bus:1614,brt:3010,37,distance:bus-rail
+bus:1622,m:Meydan-e San'at,91,distance:bus-rail
+bus:1649,m:Meydan-e San'at,111,distance:bus-rail
+bus:1655,m:Meydan-e San'at,55,distance:bus-rail
+bus:1656,m:Meydan-e Ketab,143,distance:bus-rail
+bus:1657,m:Meydan-e San'at,46,distance:bus-rail
+bus:1669,m:Meydan-e San'at,30,distance:bus-rail
+bus:1680,brt:1770,175,distance:bus-rail
+bus:1686,m:Daneshgah-e Sharif,115,distance:bus-rail
+bus:1690,m:Meydan-e San'at,133,distance:bus-rail
+bus:1723,m:Shahid Dadman,122,distance:bus-rail
+bus:1725,m:Shahid Dadman,102,distance:bus-rail
+bus:1735,m:Meydan-e Ketab,77,distance:bus-rail
+bus:1789,m:Shademan,95,distance:bus-rail
+bus:1821,brt:1770,167,distance:bus-rail
+bus:1823,brt:1770,158,distance:bus-rail
+bus:1825,brt:1770,140,distance:bus-rail
+bus:1875,m:Marzdaran,53,distance:bus-rail
+bus:1915,m:Modafean-e Salamat,86,distance:bus-rail
+bus:1951,m:Daneshgah-e Sharif,126,distance:bus-rail
+bus:2000,m:Shahid Dadman,113,distance:bus-rail
+bus:2006,brt:2040,11,distance:bus-rail
+bus:2008,brt:2040,10,distance:bus-rail
+bus:2010,brt:1990,117,distance:bus-rail
+bus:2052,brt:2060,17,distance:bus-rail
+bus:2071,brt:2050,30,distance:bus-rail
+bus:2107,brt:3030,30,distance:bus-rail
+bus:2108,brt:3030,12,distance:bus-rail
+bus:2121,m:Gholhak,154,distance:bus-rail
+bus:2123,m:Gholhak,90,distance:bus-rail
+bus:2157,brt:2130,19,distance:bus-rail
+bus:2161,brt:2140,125,distance:bus-rail
+bus:2163,brt:2140,145,distance:bus-rail
+bus:2165,brt:2150,51,distance:bus-rail
+bus:2167,brt:2150,75,distance:bus-rail
+bus:2169,brt:2160,87,distance:bus-rail
+bus:2171,brt:2160,119,distance:bus-rail
+bus:2173,brt:2170,48,distance:bus-rail
+bus:2175,brt:2170,72,distance:bus-rail
+bus:2177,brt:2180,69,distance:bus-rail
+bus:2179,brt:2180,101,distance:bus-rail
+bus:2181,brt:2190,22,distance:bus-rail
+bus:2183,brt:2190,40,distance:bus-rail
+bus:2185,brt:2200,34,distance:bus-rail
+bus:2187,brt:2210,93,distance:bus-rail
+bus:2190,brt:2480,12,distance:bus-rail
+bus:2287,brt:2210,20,distance:bus-rail
+bus:2321,m:Tehranpars,57,distance:bus-rail
+bus:2323,m:Tehranpars,34,distance:bus-rail
+bus:2331,brt:1970,88,distance:bus-rail
+bus:2335,brt:2000,158,distance:bus-rail
+bus:2343,brt:2020,14,distance:bus-rail
+bus:2349,brt:2030,82,distance:bus-rail
+bus:2351,brt:2030,93,distance:bus-rail
+bus:2372,m:Shahid Zeynoddin,57,distance:bus-rail
+bus:2386,m:Shahid Zeynoddin,76,distance:bus-rail
+bus:2414,brt:2000,14,distance:bus-rail
+bus:2415,brt:2630,13,distance:bus-rail
+bus:2416,brt:2010,14,distance:bus-rail
+bus:2418,brt:2010,12,distance:bus-rail
+bus:2420,brt:2020,13,distance:bus-rail
+bus:2422,brt:2020,13,distance:bus-rail
+bus:2424,brt:2030,11,distance:bus-rail
+bus:2426,brt:2030,7,distance:bus-rail
+bus:2428,brt:1980,74,distance:bus-rail
+bus:2430,m:Sarsabz,74,distance:bus-rail
+bus:2432,brt:1990,9,distance:bus-rail
+bus:2434,brt:1990,17,distance:bus-rail
+bus:2436,brt:2000,11,distance:bus-rail
+bus:2468,brt:2650,46,distance:bus-rail
+bus:2470,brt:1970,56,distance:bus-rail
+bus:2474,brt:2660,23,distance:bus-rail
+bus:2476,brt:2630,12,distance:bus-rail
+bus:2477,brt:1990,79,distance:bus-rail
+bus:2486,brt:1990,88,distance:bus-rail
+bus:2492,brt:2640,75,distance:bus-rail
+bus:2553,m:Farhangsara,147,distance:bus-rail
+bus:2555,m:Farhangsara,57,distance:bus-rail
+bus:2566,brt:2650,33,distance:bus-rail
+bus:2568,brt:2660,15,distance:bus-rail
+bus:2570,brt:1990,35,distance:bus-rail
+bus:2574,brt:1990,112,distance:bus-rail
+bus:2578,brt:1990,119,distance:bus-rail
+bus:2600,brt:2640,18,distance:bus-rail
+bus:2601,brt:2640,15,distance:bus-rail
+bus:2613,brt:1980,77,distance:bus-rail
+bus:2615,brt:1980,44,distance:bus-rail
+bus:2619,brt:1990,145,distance:bus-rail
+bus:2621,brt:1990,135,distance:bus-rail
+bus:2638,brt:1990,151,distance:bus-rail
+bus:2816,m:Eram-e Sabz,104,distance:bus-rail
+bus:2818,brt:3020,59,distance:bus-rail
+bus:2819,brt:2920,15,distance:bus-rail
+bus:2821,brt:2920,21,distance:bus-rail
+bus:2823,brt:2930,6,distance:bus-rail
+bus:2825,brt:2930,15,distance:bus-rail
+bus:2826,brt:2950,139,distance:bus-rail
+bus:2827,brt:2940,15,distance:bus-rail
+bus:2829,brt:2940,12,distance:bus-rail
+bus:2831,brt:2950,103,distance:bus-rail
+bus:2833,brt:2960,6,distance:bus-rail
+bus:2835,brt:2960,16,distance:bus-rail
+bus:2837,brt:2970,21,distance:bus-rail
+bus:2839,brt:2970,11,distance:bus-rail
+bus:2841,brt:2980,27,distance:bus-rail
+bus:2843,brt:2980,10,distance:bus-rail
+bus:2845,brt:2990,18,distance:bus-rail
+bus:2847,brt:2990,10,distance:bus-rail
+bus:2849,brt:3000,12,distance:bus-rail
+bus:2851,brt:3000,15,distance:bus-rail
+bus:2853,brt:3010,8,distance:bus-rail
+bus:2855,brt:3010,17,distance:bus-rail
+bus:2858,m:Tehran (Sadeghiyeh),97,distance:bus-rail
+bus:2859,brt:3020,23,distance:bus-rail
+bus:2860,m:Tehran (Sadeghiyeh),90,distance:bus-rail
+bus:2861,brt:3020,17,distance:bus-rail
+bus:2862,m:Tehran (Sadeghiyeh),82,distance:bus-rail
+bus:2864,m:Tehran (Sadeghiyeh),80,distance:bus-rail
+bus:2866,m:Tehran (Sadeghiyeh),80,distance:bus-rail
+bus:2868,m:Tehran (Sadeghiyeh),86,distance:bus-rail
+bus:2869,brt:1280,18,distance:bus-rail
+bus:2870,m:Tehran (Sadeghiyeh),83,distance:bus-rail
+bus:2880,brt:1270,74,distance:bus-rail
+bus:2882,brt:1270,68,distance:bus-rail
+bus:2884,brt:1270,62,distance:bus-rail
+bus:2886,brt:3040,32,distance:bus-rail
+bus:2887,brt:1280,22,distance:bus-rail
+bus:2888,brt:1270,47,distance:bus-rail
+bus:2890,brt:1270,42,distance:bus-rail
+bus:2898,brt:3040,35,distance:bus-rail
+bus:2900,brt:1000,37,distance:bus-rail
+bus:2904,brt:1270,44,distance:bus-rail
+bus:2906,brt:1000,38,distance:bus-rail
+bus:2908,brt:1270,33,distance:bus-rail
+bus:2910,brt:1270,28,distance:bus-rail
+bus:2914,brt:1270,30,distance:bus-rail
+bus:2916,brt:1270,29,distance:bus-rail
+bus:2919,m:Ayatollah Kashani,51,distance:bus-rail
+bus:2922,m:Tehran (Sadeghiyeh),47,distance:bus-rail
+bus:2942,m:Meydan-e Azadi,78,distance:bus-rail
+bus:2953,brt:1000,3,distance:bus-rail
+bus:2962,m:Bimeh,20,distance:bus-rail
+bus:2975,m:Eram-e Sabz,81,distance:bus-rail
+bus:2982,m:Eram-e Sabz,141,distance:bus-rail
+bus:3020,m:Eram-e Sabz,121,distance:bus-rail
+bus:3072,m:Eram-e Sabz,129,distance:bus-rail
+bus:3084,m:Shahid Ashrafi Esfahani,63,distance:bus-rail
+bus:3085,m:Ayatollah Kashani,105,distance:bus-rail
+bus:3132,m:Tehran (Sadeghiyeh),98,distance:bus-rail
+bus:3134,m:Tehran (Sadeghiyeh),90,distance:bus-rail
+bus:3253,brt:2200,47,distance:bus-rail
+bus:3269,brt:2890,63,distance:bus-rail
+bus:3271,brt:2900,11,distance:bus-rail
+bus:3273,brt:2900,6,distance:bus-rail
+bus:3275,brt:2910,8,distance:bus-rail
+bus:3277,brt:2910,8,distance:bus-rail
+bus:3289,m:Tehran (Sadeghiyeh),80,distance:bus-rail
+bus:3297,brt:1270,20,distance:bus-rail
+bus:3299,brt:1270,155,distance:bus-rail
+bus:3302,m:Shohada-ye Haftom-e Tir,169,distance:bus-rail
+bus:3317,m:Shohada-ye Haftom-e Tir,138,distance:bus-rail
+bus:3323,brt:2060,5,distance:bus-rail
+bus:3328,m:Ayatollah Taleghani,94,distance:bus-rail
+bus:3332,brt:1160,16,distance:bus-rail
+bus:3334,brt:2290,174,distance:bus-rail
+bus:3336,brt:2290,178,distance:bus-rail
+bus:3337,brt:2060,39,distance:bus-rail
+bus:3340,m:Mirza-ye Shirazi,18,distance:bus-rail
+bus:3351,brt:1060,1,distance:bus-rail
+bus:3353,brt:1060,1,distance:bus-rail
+bus:3355,brt:1070,73,distance:bus-rail
+bus:3357,brt:1070,1,distance:bus-rail
+bus:3359,brt:1070,1,distance:bus-rail
+bus:3361,brt:1070,23,distance:bus-rail
+bus:3363,brt:1070,131,distance:bus-rail
+bus:3365,brt:1080,1,distance:bus-rail
+bus:3367,brt:1080,1,distance:bus-rail
+bus:3371,brt:1090,59,distance:bus-rail
+bus:3373,m:Teatr-e Shahr,24,distance:bus-rail
+bus:3377,m:Ferdowsi,51,distance:bus-rail
+bus:3379,brt:2060,26,distance:bus-rail
+bus:3381,brt:1100,102,distance:bus-rail
+bus:3384,m:Meydan-e Enghelab-e Eslami,178,distance:bus-rail
+bus:3385,brt:1110,7,distance:bus-rail
+bus:3387,brt:1110,7,distance:bus-rail
+bus:3401,brt:2290,33,distance:bus-rail
+bus:3407,brt:2220,54,distance:bus-rail
+bus:3409,brt:2220,38,distance:bus-rail
+bus:3410,brt:2310,82,distance:bus-rail
+bus:3411,brt:2230,63,distance:bus-rail
+bus:3413,brt:2230,49,distance:bus-rail
+bus:3415,brt:2240,47,distance:bus-rail
+bus:3417,brt:2240,42,distance:bus-rail
+bus:3419,brt:2250,100,distance:bus-rail
+bus:3421,brt:2250,65,distance:bus-rail
+bus:3423,brt:2280,95,distance:bus-rail
+bus:3425,brt:2270,100,distance:bus-rail
+bus:3427,brt:2280,26,distance:bus-rail
+bus:3429,brt:2290,4,distance:bus-rail
+bus:3430,brt:2280,104,distance:bus-rail
+bus:3442,m:Towhid,23,distance:bus-rail
+bus:3446,m:Shohada-ye Haftom-e Tir,59,distance:bus-rail
+bus:3450,brt:2260,7,distance:bus-rail
+bus:3452,m:Shohada-ye Haftom-e Tir,118,distance:bus-rail
+bus:3458,brt:2060,7,distance:bus-rail
+bus:3459,m:Kargar,49,distance:bus-rail
+bus:3461,m:Kargar,30,distance:bus-rail
+bus:3480,brt:2310,80,distance:bus-rail
+bus:3503,brt:2300,75,distance:bus-rail
+bus:3505,brt:2300,59,distance:bus-rail
+bus:3507,brt:2310,34,distance:bus-rail
+bus:3509,brt:2330,3,distance:bus-rail
+bus:3511,brt:2320,43,distance:bus-rail
+bus:3513,brt:2340,24,distance:bus-rail
+bus:3515,brt:2340,41,distance:bus-rail
+bus:3517,brt:2350,44,distance:bus-rail
+bus:3577,brt:1100,99,distance:bus-rail
+bus:3609,m:Meydan-e Enghelab-e Eslami,170,distance:bus-rail
+bus:3643,brt:2060,35,distance:bus-rail
+bus:3679,brt:2310,56,distance:bus-rail
+bus:3685,m:Meydan-e Hazrat-e Vali Asr,87,distance:bus-rail
+bus:3700,brt:2690,5,distance:bus-rail
+bus:3701,brt:2700,2,distance:bus-rail
+bus:3703,brt:2690,3,distance:bus-rail
+bus:3705,brt:2700,8,distance:bus-rail
+bus:3710,m:Shahid Ghodousi,56,distance:bus-rail
+bus:3713,m:Shahid Ghodousi,103,distance:bus-rail
+bus:3718,m:Sohrevardi,62,distance:bus-rail
+bus:3720,brt:1990,55,distance:bus-rail
+bus:3728,brt:1150,9,distance:bus-rail
+bus:3730,m:Sohrevardi,120,distance:bus-rail
+bus:3744,m:Shahid Beheshti,84,distance:bus-rail
+bus:3748,m:Mirza-ye Shirazi,92,distance:bus-rail
+bus:3761,brt:2700,70,distance:bus-rail
+bus:3765,m:Shahid Madani,59,distance:bus-rail
+bus:3772,m:Ayatollah Taleghani,76,distance:bus-rail
+bus:3780,brt:1120,68,distance:bus-rail
+bus:3784,brt:2290,162,distance:bus-rail
+bus:3786,m:Shahid Ghodousi,87,distance:bus-rail
+bus:3842,brt:1130,61,distance:bus-rail
+bus:3845,brt:2470,6,distance:bus-rail
+bus:3869,m:Emam Hossein,143,distance:bus-rail
+bus:3871,brt:2040,65,distance:bus-rail
+bus:3881,m:Shahid Beheshti,97,distance:bus-rail
+bus:3883,m:Sabalan,90,distance:bus-rail
+bus:3887,m:Shahid Ghodousi,16,distance:bus-rail
+bus:3901,m:Shahid Mofateh,104,distance:bus-rail
+bus:3902,brt:2050,28,distance:bus-rail
+bus:3903,m:Shahid Mofateh,43,distance:bus-rail
+bus:3915,m:Mosalla-ye Emam Khomeini,27,distance:bus-rail
+bus:3935,brt:1180,6,distance:bus-rail
+bus:3937,brt:1180,6,distance:bus-rail
+bus:3939,brt:1170,4,distance:bus-rail
+bus:3941,brt:1170,4,distance:bus-rail
+bus:3943,brt:1160,9,distance:bus-rail
+bus:3945,brt:1160,9,distance:bus-rail
+bus:3947,brt:1150,4,distance:bus-rail
+bus:3949,brt:1150,4,distance:bus-rail
+bus:3951,brt:1150,54,distance:bus-rail
+bus:3955,brt:1140,8,distance:bus-rail
+bus:3961,brt:1140,8,distance:bus-rail
+bus:3963,brt:1120,5,distance:bus-rail
+bus:3965,brt:1120,5,distance:bus-rail
+bus:3969,brt:1130,2,distance:bus-rail
+bus:3971,brt:1130,2,distance:bus-rail
+bus:4009,brt:1990,65,distance:bus-rail
+bus:4015,brt:1710,2,distance:bus-rail
+bus:4017,brt:1710,12,distance:bus-rail
+bus:4019,brt:1700,19,distance:bus-rail
+bus:4020,brt:1690,31,distance:bus-rail
+bus:4021,brt:1700,13,distance:bus-rail
+bus:4023,brt:1680,51,distance:bus-rail
+bus:4025,brt:1690,52,distance:bus-rail
+bus:4034,brt:1970,61,distance:bus-rail
+bus:4038,brt:1720,43,distance:bus-rail
+bus:4046,brt:1970,76,distance:bus-rail
+bus:4048,brt:1720,35,distance:bus-rail
+bus:4050,brt:1970,43,distance:bus-rail
+bus:4051,m:Janbazan,25,distance:bus-rail
+bus:4052,brt:1970,61,distance:bus-rail
+bus:4057,m:Fadak,65,distance:bus-rail
+bus:4063,brt:2670,96,distance:bus-rail
+bus:4065,brt:2670,93,distance:bus-rail
+bus:4067,brt:2680,144,distance:bus-rail
+bus:4068,brt:1990,96,distance:bus-rail
+bus:4069,m:Sabalan,97,distance:bus-rail
+bus:4072,brt:1990,72,distance:bus-rail
+bus:4074,brt:1990,75,distance:bus-rail
+bus:4084,brt:1690,88,distance:bus-rail
+bus:4090,brt:1690,84,distance:bus-rail
+bus:4096,brt:1990,62,distance:bus-rail
+bus:4117,brt:1260,33,distance:bus-rail
+bus:4119,brt:1240,125,distance:bus-rail
+bus:4123,brt:1260,34,distance:bus-rail
+bus:4125,brt:1260,56,distance:bus-rail
+bus:4129,brt:1240,98,distance:bus-rail
+bus:4131,brt:1240,6,distance:bus-rail
+bus:4133,brt:1240,96,distance:bus-rail
+bus:4135,brt:1240,6,distance:bus-rail
+bus:4136,brt:1200,33,distance:bus-rail
+bus:4137,brt:1230,5,distance:bus-rail
+bus:4139,brt:1230,5,distance:bus-rail
+bus:4140,brt:2680,4,distance:bus-rail
+bus:4141,brt:1220,56,distance:bus-rail
+bus:4145,brt:2680,5,distance:bus-rail
+bus:4147,brt:1220,56,distance:bus-rail
+bus:4149,brt:1210,3,distance:bus-rail
+bus:4151,brt:1210,3,distance:bus-rail
+bus:4153,brt:1200,2,distance:bus-rail
+bus:4155,brt:1200,17,distance:bus-rail
+bus:4157,brt:1200,2,distance:bus-rail
+bus:4159,brt:1190,5,distance:bus-rail
+bus:4161,brt:1190,5,distance:bus-rail
+bus:4172,m:Fadak,104,distance:bus-rail
+bus:4174,m:Fadak,123,distance:bus-rail
+bus:4179,brt:1970,64,distance:bus-rail
+bus:4201,brt:1010,39,distance:bus-rail
+bus:4207,brt:1020,8,distance:bus-rail
+bus:4209,brt:1020,8,distance:bus-rail
+bus:4211,brt:1020,96,distance:bus-rail
+bus:4213,brt:1030,73,distance:bus-rail
+bus:4215,brt:1030,13,distance:bus-rail
+bus:4219,brt:1030,13,distance:bus-rail
+bus:4222,m:Mehrabad Airport Terminal 4&6,50,distance:bus-rail
+bus:4226,brt:1010,79,distance:bus-rail
+bus:4289,m:Mehrabad Airport Terminal 4&6,167,distance:bus-rail
+bus:4293,brt:1280,93,distance:bus-rail
+bus:4295,brt:1280,92,distance:bus-rail
+bus:4339,brt:1300,56,distance:bus-rail
+bus:4341,brt:1300,7,distance:bus-rail
+bus:4343,brt:1300,11,distance:bus-rail
+bus:4345,brt:1300,47,distance:bus-rail
+bus:4347,brt:1300,57,distance:bus-rail
+bus:4367,brt:1310,83,distance:bus-rail
+bus:4369,brt:1310,117,distance:bus-rail
+bus:4379,brt:1290,100,distance:bus-rail
+bus:4381,brt:1290,109,distance:bus-rail
+bus:4383,brt:1290,32,distance:bus-rail
+bus:4385,brt:1290,41,distance:bus-rail
+bus:4399,brt:1320,155,distance:bus-rail
+bus:4401,brt:1050,48,distance:bus-rail
+bus:4402,brt:1040,117,distance:bus-rail
+bus:4403,brt:1050,45,distance:bus-rail
+bus:4405,brt:1830,32,distance:bus-rail
+bus:4408,brt:1320,31,distance:bus-rail
+bus:4409,brt:1340,56,distance:bus-rail
+bus:4411,brt:1840,10,distance:bus-rail
+bus:4413,m:Roudaki,69,distance:bus-rail
+bus:4414,brt:1320,35,distance:bus-rail
+bus:4415,m:Roudaki,28,distance:bus-rail
+bus:4420,brt:1340,154,distance:bus-rail
+bus:4421,brt:1860,14,distance:bus-rail
+bus:4422,brt:1350,94,distance:bus-rail
+bus:4423,brt:1860,21,distance:bus-rail
+bus:4425,brt:1330,26,distance:bus-rail
+bus:4426,brt:1870,9,distance:bus-rail
+bus:4429,brt:1340,52,distance:bus-rail
+bus:4439,brt:1040,5,distance:bus-rail
+bus:4443,brt:1040,5,distance:bus-rail
+bus:4503,brt:1840,52,distance:bus-rail
+bus:4569,brt:1830,47,distance:bus-rail
+bus:4571,brt:1840,8,distance:bus-rail
+bus:4573,brt:1320,147,distance:bus-rail
+bus:4575,brt:1320,53,distance:bus-rail
+bus:4579,m:Komeyl,50,distance:bus-rail
+bus:4581,brt:1850,61,distance:bus-rail
+bus:4585,brt:1330,13,distance:bus-rail
+bus:4587,brt:1880,21,distance:bus-rail
+bus:4589,brt:1330,48,distance:bus-rail
+bus:4590,brt:2450,10,distance:bus-rail
+bus:4595,brt:1350,36,distance:bus-rail
+bus:4602,m:Meydan-e Horr,90,distance:bus-rail
+bus:4610,brt:1390,34,distance:bus-rail
+bus:4617,brt:2360,30,distance:bus-rail
+bus:4622,brt:2480,104,distance:bus-rail
+bus:4638,brt:2480,104,distance:bus-rail
+bus:4642,brt:2480,136,distance:bus-rail
+bus:4644,brt:1090,57,distance:bus-rail
+bus:4648,m:Meydan-e Horr,18,distance:bus-rail
+bus:4655,brt:1380,164,distance:bus-rail
+bus:4658,brt:1430,33,distance:bus-rail
+bus:4660,brt:1890,98,distance:bus-rail
+bus:4677,brt:2360,39,distance:bus-rail
+bus:4679,brt:2370,38,distance:bus-rail
+bus:4681,brt:2370,23,distance:bus-rail
+bus:4683,brt:2380,42,distance:bus-rail
+bus:4685,brt:2380,41,distance:bus-rail
+bus:4687,brt:2390,82,distance:bus-rail
+bus:4689,m:Moniriyeh,59,distance:bus-rail
+bus:4691,brt:2400,4,distance:bus-rail
+bus:4693,brt:2410,52,distance:bus-rail
+bus:4695,brt:2410,49,distance:bus-rail
+bus:4697,brt:2420,36,distance:bus-rail
+bus:4699,brt:2420,24,distance:bus-rail
+bus:4701,brt:2430,84,distance:bus-rail
+bus:4703,m:Mahdiyeh,33,distance:bus-rail
+bus:4705,brt:2440,6,distance:bus-rail
+bus:4707,brt:2460,14,distance:bus-rail
+bus:4775,brt:2360,55,distance:bus-rail
+bus:4777,brt:2360,46,distance:bus-rail
+bus:4789,brt:1890,8,distance:bus-rail
+bus:4791,brt:1890,10,distance:bus-rail
+bus:4799,brt:1370,77,distance:bus-rail
+bus:4801,brt:1370,58,distance:bus-rail
+bus:4803,m:Helal Ahmar,35,distance:bus-rail
+bus:4807,brt:1380,92,distance:bus-rail
+bus:4813,m:Mahdiyeh,35,distance:bus-rail
+bus:4831,m:Hasan Abad,77,distance:bus-rail
+bus:4849,brt:2390,103,distance:bus-rail
+bus:4851,brt:2390,89,distance:bus-rail
+bus:4855,m:Moniriyeh,74,distance:bus-rail
+bus:4861,brt:2480,62,distance:bus-rail
+bus:4863,brt:2480,45,distance:bus-rail
+bus:4865,brt:2480,93,distance:bus-rail
+bus:4867,brt:2480,62,distance:bus-rail
+bus:4869,m:Rahahan,151,distance:bus-rail
+bus:4871,m:Rahahan,125,distance:bus-rail
+bus:4883,brt:2460,102,distance:bus-rail
+bus:4899,brt:1060,86,distance:bus-rail
+bus:4909,m:Baharestan,67,distance:bus-rail
+bus:4911,m:Amir Kabir,30,distance:bus-rail
+bus:4929,brt:1460,92,distance:bus-rail
+bus:4931,brt:1460,37,distance:bus-rail
+bus:4933,brt:1460,27,distance:bus-rail
+bus:4934,m:Shoush,156,distance:bus-rail
+bus:4935,brt:1460,39,distance:bus-rail
+bus:4937,m:Meydan-e Khorasan,26,distance:bus-rail
+bus:4941,m:Meydan-e Khorasan,54,distance:bus-rail
+bus:4943,m:Meydan-e Khorasan,108,distance:bus-rail
+bus:4947,m:Darvazeh Shemiran,48,distance:bus-rail
+bus:4954,m:Panzdah-e Khordad,66,distance:bus-rail
+bus:4957,m:Baharestan,144,distance:bus-rail
+bus:4961,m:Baharestan,120,distance:bus-rail
+bus:4968,m:Meydan-e Shohada,76,distance:bus-rail
+bus:4979,m:Meydan-e Shohada,95,distance:bus-rail
+bus:4998,m:Meydan-e Shohada,92,distance:bus-rail
+bus:4999,m:Sa'di,27,distance:bus-rail
+bus:5006,m:Emam Khomeini,174,distance:bus-rail
+bus:5014,brt:1400,59,distance:bus-rail
+bus:5029,brt:1100,68,distance:bus-rail
+bus:5030,m:Shohada-ye Hefdah-e Shahrivar,75,distance:bus-rail
+bus:5032,m:Shohada-ye Hefdah-e Shahrivar,74,distance:bus-rail
+bus:5045,m:Emam Khomeini,157,distance:bus-rail
+bus:5047,m:Panzdah-e Khordad,73,distance:bus-rail
+bus:5053,m:Khayyam,90,distance:bus-rail
+bus:5057,m:Khayyam,40,distance:bus-rail
+bus:5059,m:Meydan-e Mohammadiyeh,107,distance:bus-rail
+bus:5061,brt:1410,60,distance:bus-rail
+bus:5063,brt:1410,90,distance:bus-rail
+bus:5102,brt:1640,27,distance:bus-rail
+bus:5104,brt:1620,31,distance:bus-rail
+bus:5106,brt:1630,9,distance:bus-rail
+bus:5107,m:Sa'di,54,distance:bus-rail
+bus:5108,brt:1630,117,distance:bus-rail
+bus:5109,m:Sa'di,38,distance:bus-rail
+bus:5110,brt:1620,12,distance:bus-rail
+bus:5112,brt:1640,51,distance:bus-rail
+bus:5114,brt:1610,16,distance:bus-rail
+bus:5153,m:Meydan-e Ghiyam,92,distance:bus-rail
+bus:5171,m:Meydan-e Ghiyam,31,distance:bus-rail
+bus:5173,brt:1440,21,distance:bus-rail
+bus:5175,brt:1440,36,distance:bus-rail
+bus:5177,brt:1440,45,distance:bus-rail
+bus:5179,brt:1430,48,distance:bus-rail
+bus:5181,brt:1430,79,distance:bus-rail
+bus:5183,brt:1420,65,distance:bus-rail
+bus:5185,brt:1420,88,distance:bus-rail
+bus:5189,brt:1410,171,distance:bus-rail
+bus:5191,brt:1400,43,distance:bus-rail
+bus:5200,brt:2710,10,distance:bus-rail
+bus:5202,brt:2720,4,distance:bus-rail
+bus:5204,brt:2730,9,distance:bus-rail
+bus:5205,brt:1660,11,distance:bus-rail
+bus:5206,brt:2710,9,distance:bus-rail
+bus:5207,brt:1660,5,distance:bus-rail
+bus:5208,brt:2720,7,distance:bus-rail
+bus:5209,brt:1650,50,distance:bus-rail
+bus:5210,brt:2730,10,distance:bus-rail
+bus:5211,brt:1650,40,distance:bus-rail
+bus:5213,brt:1650,39,distance:bus-rail
+bus:5221,m:Meydan-e Shohada,136,distance:bus-rail
+bus:5226,m:Ebn-e Sina,70,distance:bus-rail
+bus:5235,m:Pirouzi,15,distance:bus-rail
+bus:5243,m:Nabard,37,distance:bus-rail
+bus:5245,m:Nabard,31,distance:bus-rail
+bus:5251,m:Nirou Havaei,90,distance:bus-rail
+bus:5257,brt:1220,47,distance:bus-rail
+bus:5265,brt:1670,47,distance:bus-rail
+bus:5267,brt:1670,3,distance:bus-rail
+bus:5269,brt:1670,11,distance:bus-rail
+bus:5349,m:Baharestan,35,distance:bus-rail
+bus:5351,m:Baharestan,45,distance:bus-rail
+bus:5353,brt:1650,28,distance:bus-rail
+bus:5359,brt:1150,30,distance:bus-rail
+bus:5363,brt:1150,51,distance:bus-rail
+bus:5369,brt:2720,116,distance:bus-rail
+bus:5371,brt:1160,52,distance:bus-rail
+bus:5405,brt:2740,1,distance:bus-rail
+bus:5407,brt:1640,20,distance:bus-rail
+bus:5408,brt:1640,73,distance:bus-rail
+bus:5409,brt:1640,10,distance:bus-rail
+bus:5415,brt:1630,11,distance:bus-rail
+bus:5417,brt:1630,15,distance:bus-rail
+bus:5423,brt:2750,24,distance:bus-rail
+bus:5424,brt:2770,10,distance:bus-rail
+bus:5425,brt:2760,11,distance:bus-rail
+bus:5427,brt:1620,9,distance:bus-rail
+bus:5428,brt:2750,15,distance:bus-rail
+bus:5429,brt:1620,14,distance:bus-rail
+bus:5430,brt:2770,13,distance:bus-rail
+bus:5431,brt:1610,19,distance:bus-rail
+bus:5432,brt:2740,7,distance:bus-rail
+bus:5433,brt:2760,13,distance:bus-rail
+bus:5445,m:Ahang,64,distance:bus-rail
+bus:5481,m:Varzeshgah-e Takhti,21,distance:bus-rail
+bus:5483,m:Varzeshgah-e Takhti,78,distance:bus-rail
+bus:5569,brt:1490,10,distance:bus-rail
+bus:5579,brt:1470,38,distance:bus-rail
+bus:5581,brt:1470,47,distance:bus-rail
+bus:5585,brt:1460,122,distance:bus-rail
+bus:5697,brt:2690,41,distance:bus-rail
+bus:5701,brt:1610,12,distance:bus-rail
+bus:5703,brt:1600,10,distance:bus-rail
+bus:5705,brt:1600,13,distance:bus-rail
+bus:5709,brt:1590,16,distance:bus-rail
+bus:5711,brt:1590,13,distance:bus-rail
+bus:5715,brt:1580,11,distance:bus-rail
+bus:5717,brt:1580,10,distance:bus-rail
+bus:5719,brt:1570,17,distance:bus-rail
+bus:5721,brt:1570,19,distance:bus-rail
+bus:5723,brt:1570,16,distance:bus-rail
+bus:5727,brt:1560,19,distance:bus-rail
+bus:5729,brt:1560,21,distance:bus-rail
+bus:5731,brt:1500,59,distance:bus-rail
+bus:5733,brt:1500,67,distance:bus-rail
+bus:5735,brt:1510,42,distance:bus-rail
+bus:5737,brt:1510,63,distance:bus-rail
+bus:5739,brt:1520,63,distance:bus-rail
+bus:5741,brt:1520,5,distance:bus-rail
+bus:5743,brt:1530,57,distance:bus-rail
+bus:5745,brt:1530,63,distance:bus-rail
+bus:5766,brt:1550,85,distance:bus-rail
+bus:5767,brt:2510,16,distance:bus-rail
+bus:5768,brt:1550,97,distance:bus-rail
+bus:5769,brt:2510,26,distance:bus-rail
+bus:5770,brt:2540,15,distance:bus-rail
+bus:5775,brt:2520,68,distance:bus-rail
+bus:5778,brt:1550,43,distance:bus-rail
+bus:5779,brt:2530,38,distance:bus-rail
+bus:5782,brt:1540,48,distance:bus-rail
+bus:5784,brt:1550,49,distance:bus-rail
+bus:5786,brt:1540,37,distance:bus-rail
+bus:5797,brt:2520,14,distance:bus-rail
+bus:5800,brt:2520,6,distance:bus-rail
+bus:5802,brt:2510,20,distance:bus-rail
+bus:5825,m:Meydan-e Khorasan,69,distance:bus-rail
+bus:5839,m:Shahid Rezaei,55,distance:bus-rail
+bus:5854,brt:2530,9,distance:bus-rail
+bus:5862,brt:1550,50,distance:bus-rail
+bus:5864,brt:1550,45,distance:bus-rail
+bus:5866,brt:1550,53,distance:bus-rail
+bus:5868,brt:1550,46,distance:bus-rail
+bus:5870,brt:1550,44,distance:bus-rail
+bus:5938,brt:1540,62,distance:bus-rail
+bus:5940,brt:1540,7,distance:bus-rail
+bus:5958,brt:2540,11,distance:bus-rail
+bus:5960,brt:2530,22,distance:bus-rail
+bus:5961,brt:1480,52,distance:bus-rail
+bus:5962,brt:2510,9,distance:bus-rail
+bus:5963,brt:1480,42,distance:bus-rail
+bus:5990,brt:2780,6,distance:bus-rail
+bus:5992,brt:2790,11,distance:bus-rail
+bus:5994,brt:2800,18,distance:bus-rail
+bus:5996,brt:2810,7,distance:bus-rail
+bus:5998,brt:2780,7,distance:bus-rail
+bus:6000,brt:2790,9,distance:bus-rail
+bus:6002,brt:2800,16,distance:bus-rail
+bus:6004,brt:2810,11,distance:bus-rail
+bus:6018,brt:2790,54,distance:bus-rail
+bus:6044,m:Ne'mat Abad,70,distance:bus-rail
+bus:6046,m:Ne'mat Abad,135,distance:bus-rail
+bus:6080,m:Ne'mat Abad,140,distance:bus-rail
+bus:6104,m:Ali Abad,178,distance:bus-rail
+bus:6106,m:Ali Abad,175,distance:bus-rail
+bus:6127,brt:2500,5,distance:bus-rail
+bus:6129,brt:1940,10,distance:bus-rail
+bus:6130,m:Ali Abad,176,distance:bus-rail
+bus:6139,brt:2500,39,distance:bus-rail
+bus:6140,brt:1920,13,distance:bus-rail
+bus:6141,brt:2500,27,distance:bus-rail
+bus:6142,brt:1950,1,distance:bus-rail
+bus:6151,brt:1900,62,distance:bus-rail
+bus:6153,brt:1900,3,distance:bus-rail
+bus:6155,brt:1900,146,distance:bus-rail
+bus:6157,brt:1910,19,distance:bus-rail
+bus:6161,brt:1910,5,distance:bus-rail
+bus:6163,brt:1910,4,distance:bus-rail
+bus:6172,brt:1960,26,distance:bus-rail
+bus:6174,brt:2500,17,distance:bus-rail
+bus:6190,brt:1920,175,distance:bus-rail
+bus:6192,brt:1930,6,distance:bus-rail
+bus:6193,m:Payaneh Jonoub,60,distance:bus-rail
+bus:6194,brt:1930,10,distance:bus-rail
+bus:6195,m:Payaneh Jonoub,22,distance:bus-rail
+bus:6229,brt:1950,149,distance:bus-rail
+bus:6231,brt:1940,7,distance:bus-rail
+bus:6249,brt:1900,9,distance:bus-rail
+bus:6251,brt:1940,86,distance:bus-rail
+bus:6279,m:Ali Abad,143,distance:bus-rail
+bus:6317,brt:1960,36,distance:bus-rail
+bus:6319,brt:2490,9,distance:bus-rail
+bus:6417,brt:1880,90,distance:bus-rail
+bus:6423,brt:1350,35,distance:bus-rail
+bus:6425,brt:1350,68,distance:bus-rail
+bus:6437,brt:1360,15,distance:bus-rail
+bus:6439,brt:1360,17,distance:bus-rail
+bus:6441,brt:1360,52,distance:bus-rail
+bus:6443,brt:1350,29,distance:bus-rail
+bus:6449,brt:1340,160,distance:bus-rail
+bus:6633,m:Ne'mat Abad,123,distance:bus-rail
+bus:6637,m:Azadegan,65,distance:bus-rail
+bus:6656,m:Azadegan,26,distance:bus-rail
+bus:6800,m:Azadegan,53,distance:bus-rail
+bus:6804,m:Ne'mat Abad,86,distance:bus-rail
+bus:6806,m:Ne'mat Abad,43,distance:bus-rail
+bus:6812,m:Ne'mat Abad,63,distance:bus-rail
+bus:6906,m:Abdol Abad,70,distance:bus-rail
+bus:6970,m:Azadegan,65,distance:bus-rail
+bus:6973,m:Shahrak-e Shari'ati,65,distance:bus-rail
+bus:7012,m:Shahrak-e Shari'ati,96,distance:bus-rail
+bus:7138,brt:2880,68,distance:bus-rail
+bus:7140,m:Shahr-e Rey,166,distance:bus-rail
+bus:7148,m:Shahr-e Rey,168,distance:bus-rail
+bus:7150,m:Shahr-e Rey,178,distance:bus-rail
+bus:7151,brt:2850,8,distance:bus-rail
+bus:7158,brt:2880,72,distance:bus-rail
+bus:7164,m:Shohada-ye Dowlat Abad,97,distance:bus-rail
+bus:7167,brt:2840,91,distance:bus-rail
+bus:7188,brt:2860,63,distance:bus-rail
+bus:7204,brt:2860,93,distance:bus-rail
+bus:7210,brt:2820,45,distance:bus-rail
+bus:7216,brt:2860,2,distance:bus-rail
+bus:7218,brt:2820,29,distance:bus-rail
+bus:7222,brt:2830,62,distance:bus-rail
+bus:7224,brt:2860,8,distance:bus-rail
+bus:7226,brt:2880,66,distance:bus-rail
+bus:7228,brt:2840,12,distance:bus-rail
+bus:7230,brt:2850,1,distance:bus-rail
+bus:7232,brt:2850,8,distance:bus-rail
+bus:7238,brt:2870,17,distance:bus-rail
+bus:7240,brt:2840,12,distance:bus-rail
+bus:7477,m:Shahr-e Rey,162,distance:bus-rail
+bus:7481,m:Shahr-e Rey,174,distance:bus-rail
+bus:7485,m:Shahr-e Rey,171,distance:bus-rail
+bus:7493,m:Shahr-e Rey,134,distance:bus-rail
+bus:7627,m:Kahrizak,174,distance:bus-rail
+bus:8107,m:Shahran,138,distance:bus-rail
+bus:8108,m:Vardavard,71,distance:bus-rail
+bus:8162,m:Shahran,124,distance:bus-rail
+bus:8235,m:Vardavard,111,distance:bus-rail
+bus:8247,m:Vardavard,121,distance:bus-rail
+bus:8333,m:Vardavard,81,distance:bus-rail
+bus:8335,m:Vardavard,97,distance:bus-rail
+bus:8345,m:Chitgar,176,distance:bus-rail
+bus:8348,m:Chitgar,171,distance:bus-rail
+bus:8349,m:Iran Khodro,127,distance:bus-rail
+bus:8352,m:Varzeshgah-e Azadi,18,distance:bus-rail
+bus:8354,m:Varzeshgah-e Azadi,52,distance:bus-rail
+bus:8367,m:Chitgar,163,distance:bus-rail
+bus:8369,m:Chitgar,118,distance:bus-rail
+bus:8399,m:Iran Khodro,102,distance:bus-rail
+bus:8402,brt:1130,44,distance:bus-rail
+bus:9001,m:Meydan-e Shohada,37,distance:bus-rail
+bus:9100,m:Fadak,22,distance:bus-rail
+bus:9274,m:Shahid Madani,57,distance:bus-rail

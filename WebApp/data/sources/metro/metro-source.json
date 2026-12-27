@@ -1,0 +1,3147 @@
+{
+ "note": "Metro source snapshot extracted once from the original app.js constants. Source of truth for the metro layer.",
+ "LINE_META": {
+  "1": {
+   "name": "خط ۱",
+   "color": "var(--l1)",
+   "hex": "#da291c",
+   "mode": "metro"
+  },
+  "2": {
+   "name": "خط ۲",
+   "color": "var(--l2)",
+   "hex": "#1c3f94",
+   "mode": "metro"
+  },
+  "3": {
+   "name": "خط ۳",
+   "color": "var(--l3)",
+   "hex": "#00a9e0",
+   "mode": "metro"
+  },
+  "4": {
+   "name": "خط ۴",
+   "color": "var(--l4)",
+   "hex": "#8e44ad",
+   "mode": "metro"
+  },
+  "5": {
+   "name": "خط ۵",
+   "color": "var(--l5)",
+   "hex": "#2e8b57",
+   "mode": "metro"
+  },
+  "6": {
+   "name": "خط ۶",
+   "color": "var(--l6)",
+   "hex": "#ec6eac",
+   "mode": "metro"
+  },
+  "7": {
+   "name": "خط ۷",
+   "color": "var(--l7)",
+   "hex": "#4b0082",
+   "mode": "metro"
+  }
+ },
+ "LINE_PATHS": [
+  {
+   "id": 1,
+   "pid": "L1-main",
+   "path": [
+    "Tajrish",
+    "Gheytariyeh",
+    "Shahid Sadr",
+    "Gholhak",
+    "Doctor Shari'ati",
+    "Mirdamad",
+    "Shahid Haghani",
+    "Shahid Hemmat",
+    "Mosalla-ye Emam Khomeini",
+    "Shahid Beheshti",
+    "Shahid Mofateh",
+    "Shohada-ye Haftom-e Tir",
+    "Ayatollah Taleghani",
+    "Darvazeh Dowlat",
+    "Sa'di",
+    "Emam Khomeini",
+    "Panzdah-e Khordad",
+    "Khayyam",
+    "Meydan-e Mohammadiyeh",
+    "Shoush",
+    "Payaneh Jonoub",
+    "Shahid Bokharaei",
+    "Ali Abad",
+    "Javanmard-e Ghassab",
+    "Shahr-e Rey",
+    "Palayeshgah",
+    "Shahed-Bagher Shahr",
+    "Haram-e Motahhar-e Emam Khomeini",
+    "Kahrizak"
+   ]
+  },
+  {
+   "id": 1,
+   "pid": "L1-west",
+   "path": [
+    "Shahed-Bagher Shahr",
+    "Namayeshgah-e Shar-e Aftab",
+    "Imam Khomeini Airport",
+    "Shahr-e Parand"
+   ]
+  },
+  {
+   "id": 2,
+   "pid": "L2-main",
+   "path": [
+    "Farhangsara",
+    "Tehranpars",
+    "Shahid Bagheri",
+    "Daneshgah-e Elm-o San'at",
+    "Sarsabz",
+    "Janbazan",
+    "Fadak",
+    "Sabalan",
+    "Shahid Madani",
+    "Emam Hossein",
+    "Darvazeh Shemiran",
+    "Baharestan",
+    "Mellat",
+    "Emam Khomeini",
+    "Hasan Abad",
+    "Daneshgah-e Emam Ali",
+    "Meydan-e Horr",
+    "Shahid Navab Safavi",
+    "Shademan",
+    "Daneshgah-e Sharif",
+    "Tarasht",
+    "Tehran (Sadeghiyeh)"
+   ]
+  },
+  {
+   "id": 3,
+   "pid": "L3-main",
+   "path": [
+    "Gha'em",
+    "Shahid Mahallati",
+    "Aghdasiyeh",
+    "Nobonyad",
+    "Hossein Abad",
+    "Meydan-e Heravi",
+    "Shahid Zeynoddin",
+    "Khajeh Abdollah-e Ansari",
+    "Shahid Sayyad-e Shirazi",
+    "Shahid Ghodousi",
+    "Sohrevardi",
+    "Shahid Beheshti",
+    "Mirza-ye Shirazi",
+    "Meydan-e Jahad",
+    "Meydan-e Hazrat-e Vali Asr",
+    "Teatr-e Shahr",
+    "Moniriyeh",
+    "Mahdiyeh",
+    "Rahahan",
+    "Javadiyeh",
+    "Zamzam",
+    "Shahrak-e Shari'ati",
+    "Abdol Abad",
+    "Ne'mat Abad",
+    "Azadegan"
+   ]
+  },
+  {
+   "id": 4,
+   "pid": "L4-main",
+   "path": [
+    "Shahid Kolahdouz",
+    "Nirou Havaei",
+    "Nabard",
+    "Pirouzi",
+    "Ebn-e Sina",
+    "Meydan-e Shohada",
+    "Darvazeh Shemiran",
+    "Darvazeh Dowlat",
+    "Ferdowsi",
+    "Teatr-e Shahr",
+    "Meydan-e Enghelab-e Eslami",
+    "Towhid",
+    "Shademan",
+    "Doctor Habibollah",
+    "Ostad Mo'in",
+    "Meydan-e Azadi",
+    "Bimeh",
+    "Shahrak-e Ekbatan",
+    "Eram-e Sabz",
+    "Allameh Jafari"
+   ]
+  },
+  {
+   "id": 4,
+   "pid": "L4-south",
+   "path": [
+    "Bimeh",
+    "Mehrabad Airport Terminal 1&2",
+    "Mehrabad Airport Terminal 4&6"
+   ]
+  },
+  {
+   "id": 5,
+   "pid": "L5-main",
+   "path": [
+    "Tehran (Sadeghiyeh)",
+    "Eram-e Sabz",
+    "Varzeshgah-e Azadi",
+    "Chitgar",
+    "Iran Khodro",
+    "Vardavard",
+    "Garmdarreh",
+    "Atmosfer",
+    "Karaj",
+    "Mohammad Shahr",
+    "Golshahr"
+   ]
+  },
+  {
+   "id": 5,
+   "pid": "L5-west",
+   "path": [
+    "Golshahr",
+    "Shahid Fakhrizade",
+    "Shahid Sepahbod Ghasem Soleimani"
+   ]
+  },
+  {
+   "id": 6,
+   "pid": "L6-main",
+   "path": [
+    "Shohada-ye Dowlat Abad",
+    "Kiyan Shahr",
+    "Be'sat",
+    "Shahid Rezaei",
+    "Meydan-e Khorasan",
+    "Amir Kabir",
+    "Meydan-e Shohada",
+    "Emam Hossein",
+    "Sarbaz-e Vatan",
+    "Bahar Shiraz",
+    "Shohada-ye Haftom-e Tir",
+    "Maryam-e-Moghaddas",
+    "Meydan-e Hazrat-e Vali Asr",
+    "Boostan-e Laleh",
+    "Kargar",
+    "Daneshgah-e Tarbiat Modarres",
+    "Shahrak-e Azmayesh",
+    "Marzdaran",
+    "Yadegar-e Emam",
+    "Shahid Ashrafi Esfahani",
+    "Shahid Sattari",
+    "Ayatollah Kashani",
+    "Shahr-e Ziba",
+    "Shahran",
+    "Shohada-ye Kan",
+    "Shahid Arman Aliverdi (Kohsar)"
+   ]
+  },
+  {
+   "id": 7,
+   "pid": "L7-main",
+   "path": [
+    "Varzeshgah-e Takhti",
+    "Basij",
+    "Ahang",
+    "Chehel Tan-e Doulab",
+    "Shohada-ye Hefdah-e Shahrivar",
+    "Meydan-e Ghiyam",
+    "Mowlavi",
+    "Meydan-e Mohammadiyeh",
+    "Mahdiyeh",
+    "Helal Ahmar",
+    "Beryanak",
+    "Komeyl",
+    "Roudaki",
+    "Shahid Navab Safavi",
+    "Towhid",
+    "Modafean-e Salamat",
+    "Daneshgah-e Tarbiat Modarres",
+    "Boostan-e Goftegou",
+    "Borj-e Milad-e Tehran",
+    "Meydan-e San'at",
+    "Shahid Dadman",
+    "Meydan-e Ketab"
+   ]
+  }
+ ],
+ "STATION_FA": {
+  "Abdol Abad": "عبدل آباد",
+  "Aghdasiyeh": "اقدسیه",
+  "Ahang": "آهنگ",
+  "Ali Abad": "علی آباد",
+  "Allameh Jafari": "علامه جعفری",
+  "Amir Kabir": "امیرکبیر",
+  "Atmosfer": "اتمسفر",
+  "Ayatollah Kashani": "آیت الله کاشانی",
+  "Ayatollah Taleghani": "آیت الله طالقانی",
+  "Azadegan": "آزادگان",
+  "Bahar Shiraz": "بهار شیراز",
+  "Baharestan": "بهارستان",
+  "Basij": "بسیج",
+  "Be'sat": "بعثت",
+  "Beryanak": "بریانک",
+  "Bimeh": "بیمه",
+  "Boostan-e Goftegou": "بوستان گفتگو",
+  "Boostan-e Laleh": "بوستان لاله",
+  "Borj-e Milad-e Tehran": "برج میلاد تهران",
+  "Chehel Tan-e Doulab": "چهل تن دولاب",
+  "Chitgar": "چیتگر",
+  "Daneshgah-e Elm-o San'at": "دانشگاه علم و صنعت",
+  "Daneshgah-e Emam Ali": "دانشگاه امام علی (ع)",
+  "Daneshgah-e Sharif": "دانشگاه شریف",
+  "Daneshgah-e Tarbiat Modarres": "دانشگاه تربیت مدرس",
+  "Darvazeh Dowlat": "دروازه دولت",
+  "Darvazeh Shemiran": "دروازه شمیران",
+  "Doctor Habibollah": "دکتر حبیب اله",
+  "Doctor Shari'ati": "دکتر شریعتی",
+  "Ebn-e Sina": "ابن سینا",
+  "Emam Hossein": "امام حسین (ع)",
+  "Emam Khomeini": "امام خمینی (ره)",
+  "Eram-e Sabz": "ارم سبز",
+  "Fadak": "فدک",
+  "Farhangsara": "فرهنگسرا",
+  "Ferdowsi": "فردوسی",
+  "Garmdarreh": "گرم دره",
+  "Gha'em": "قائم",
+  "Gheytariyeh": "قیطریه",
+  "Gholhak": "قلهک",
+  "Golshahr": "گلشهر",
+  "Haram-e Motahhar-e Emam Khomeini": "حرم مطهر امام خمینی (ره)",
+  "Hasan Abad": "حسن آباد",
+  "Helal Ahmar": "هلال احمر",
+  "Hossein Abad": "حسین آباد",
+  "Imam Khomeini Airport": "فرودگاه امام خمینی (ره)",
+  "Iran Khodro": "ایران خودرو",
+  "Janbazan": "جانبازان",
+  "Javadiyeh": "جوادیه",
+  "Javanmard-e Ghassab": "جوانمرد قصاب",
+  "Kahrizak": "کهریزک",
+  "Karaj": "کرج",
+  "Kargar": "کارگر",
+  "Khajeh Abdollah-e Ansari": "خواجه عبدالله انصاری",
+  "Khayyam": "خیام",
+  "Kiyan Shahr": "کیان شهر",
+  "Komeyl": "کمیل",
+  "Mahdiyeh": "مهدیه",
+  "Maryam-e-Moghaddas": "مریم مقدس (س)",
+  "Marzdaran": "مرزداران",
+  "Mehrabad Airport Terminal 1&2": "پایانه ۱و۲ فرودگاه مهرآباد",
+  "Mehrabad Airport Terminal 4&6": "پایانه ۴و۶ فرودگاه مهرآباد",
+  "Mellat": "ملت",
+  "Meydan-e Azadi": "میدان آزادی",
+  "Meydan-e Enghelab-e Eslami": "میدان انقلاب اسلامی",
+  "Meydan-e Ghiyam": "میدان قیام",
+  "Meydan-e Hazrat-e Vali Asr": "میدان حضرت ولیعصر (عج)",
+  "Meydan-e Heravi": "میدان هروی",
+  "Meydan-e Horr": "میدان حر",
+  "Meydan-e Jahad": "میدان جهاد",
+  "Meydan-e Ketab": "میدان کتاب",
+  "Meydan-e Khorasan": "میدان خراسان",
+  "Meydan-e Mohammadiyeh": "میدان محمدیه",
+  "Meydan-e San'at": "میدان صنعت",
+  "Meydan-e Shohada": "میدان شهداء",
+  "Mirdamad": "میرداماد",
+  "Mirza-ye Shirazi": "میرزای شیرازی",
+  "Modafean-e Salamat": "مدافعان سلامت",
+  "Mohammad Shahr": "محمد شهر",
+  "Moniriyeh": "منیریه",
+  "Mosalla-ye Emam Khomeini": "مصلی امام خمینی (ره)",
+  "Mowlavi": "مولوی",
+  "Nabard": "نبرد",
+  "Namayeshgah-e Shar-e Aftab": "نمایشگاه شهر آفتاب",
+  "Ne'mat Abad": "نعمت آباد",
+  "Nirou Havaei": "نیرو هوایی",
+  "Nobonyad": "نوبنیاد",
+  "Ostad Mo'in": "استاد معین",
+  "Palayeshgah": "پالایشگاه",
+  "Panzdah-e Khordad": "پانزده خرداد",
+  "Payaneh Jonoub": "پایانه جنوب",
+  "Pirouzi": "پیروزی",
+  "Rahahan": "راه آهن",
+  "Roudaki": "رودکی",
+  "Sa'di": "سعدی",
+  "Sabalan": "سبلان",
+  "Sarbaz-e Vatan": "سرباز وطن",
+  "Sarsabz": "سرسبز",
+  "Shademan": "شادمان",
+  "Shahed-Bagher Shahr": "شاهد - باقرشهر",
+  "Shahid Arman Aliverdi (Kohsar)": "شهید آرمان علی وردی (کوهسار)",
+  "Shahid Ashrafi Esfahani": "شهید اشرفی اصفهانی",
+  "Shahid Bagheri": "شهید باقری",
+  "Shahid Beheshti": "شهید بهشتی",
+  "Shahid Bokharaei": "شهید بخارایی",
+  "Shahid Dadman": "شهید دادمان",
+  "Shahid Fakhrizade": "شهید فخری زاده",
+  "Shahid Ghodousi": "شهید قدوسی",
+  "Shahid Haghani": "شهید حقانی",
+  "Shahid Hemmat": "شهید همت",
+  "Shahid Kolahdouz": "شهید کلاهدوز",
+  "Shahid Madani": "شهید مدنی",
+  "Shahid Mahallati": "شهید محلاتی",
+  "Shahid Mofateh": "شهید مفتح",
+  "Shahid Navab Safavi": "شهید نواب صفوی",
+  "Shahid Rezaei": "شهید رضایی",
+  "Shahid Sadr": "شهید صدر",
+  "Shahid Sattari": "شهید ستاری",
+  "Shahid Sayyad-e Shirazi": "شهید صیاد شیرازی",
+  "Shahid Sepahbod Ghasem Soleimani": "شهید سپهبد قاسم سلیمانی",
+  "Shahid Zeynoddin": "شهید زین الدین",
+  "Shahr-e Parand": "شهر پرند",
+  "Shahr-e Rey": "شهرری",
+  "Shahr-e Ziba": "شهرزیبا",
+  "Shahrak-e Azmayesh": "شهرک آزمایش",
+  "Shahrak-e Ekbatan": "شهرک اکباتان",
+  "Shahrak-e Shari'ati": "شهرک شریعتی",
+  "Shahran": "شهران",
+  "Shohada-ye Dowlat Abad": "شهدای دولت آباد",
+  "Shohada-ye Haftom-e Tir": "شهدای هفتم تیر",
+  "Shohada-ye Hefdah-e Shahrivar": "شهدای هفده شهریور",
+  "Shohada-ye Kan": "شهدای کن",
+  "Shoush": "شوش",
+  "Sohrevardi": "سهروردی",
+  "Tajrish": "تجریش",
+  "Tarasht": "طرشت",
+  "Teatr-e Shahr": "تئاتر شهر",
+  "Tehran (Sadeghiyeh)": "تهران (صادقیه)",
+  "Tehranpars": "تهرانپارس",
+  "Towhid": "توحید",
+  "Vardavard": "وردآورد",
+  "Varzeshgah-e Azadi": "ورزشگاه آزادی",
+  "Varzeshgah-e Takhti": "ورزشگاه تختی",
+  "Yadegar-e Emam": "یادگار امام (ره)",
+  "Zamzam": "زمزم"
+ },
+ "STATION_COORDS": {
+  "Abdol Abad": [
+   35.638136,
+   51.36016
+  ],
+  "Aghdasiyeh": [
+   35.800364,
+   51.483775
+  ],
+  "Ahang": [
+   35.669532,
+   51.473829
+  ],
+  "Ali Abad": [
+   35.629763,
+   51.416111
+  ],
+  "Allameh Jafari": [
+   35.730719,
+   51.307255
+  ],
+  "Amir Kabir": [
+   35.68248,
+   51.447023
+  ],
+  "Atmosfer": [
+   35.766531,
+   51.046565
+  ],
+  "Ayatollah Kashani": [
+   35.74101,
+   51.302598
+  ],
+  "Ayatollah Taleghani": [
+   35.707454,
+   51.425498
+  ],
+  "Azadegan": [
+   35.627327,
+   51.335491
+  ],
+  "Bahar Shiraz": [
+   35.7122,
+   51.4325
+  ],
+  "Baharestan": [
+   35.691913,
+   51.432758
+  ],
+  "Basij": [
+   35.666748,
+   51.490859
+  ],
+  "Be'sat": [
+   35.644726,
+   51.444266
+  ],
+  "Beryanak": [
+   35.673191,
+   51.3808
+  ],
+  "Bimeh": [
+   35.699634,
+   51.320203
+  ],
+  "Boostan-e Goftegou": [
+   35.73256,
+   51.382599
+  ],
+  "Boostan-e Laleh": [
+   35.708173,
+   51.390847
+  ],
+  "Borj-e Milad-e Tehran": [
+   35.747707,
+   51.378313
+  ],
+  "Chehel Tan-e Doulab": [
+   35.667938,
+   51.462569
+  ],
+  "Chitgar": [
+   35.717052,
+   51.243843
+  ],
+  "Daneshgah-e Elm-o San'at": [
+   35.73461,
+   51.505015
+  ],
+  "Daneshgah-e Emam Ali": [
+   35.687226,
+   51.399424
+  ],
+  "Daneshgah-e Sharif": [
+   35.705805,
+   51.353633
+  ],
+  "Daneshgah-e Tarbiat Modarres": [
+   35.724137,
+   51.381302
+  ],
+  "Darvazeh Dowlat": [
+   35.70178,
+   51.42575
+  ],
+  "Darvazeh Shemiran": [
+   35.699086,
+   51.4377
+  ],
+  "Doctor Habibollah": [
+   35.700689,
+   51.356039
+  ],
+  "Doctor Shari'ati": [
+   35.762679,
+   51.444242
+  ],
+  "Ebn-e Sina": [
+   35.690643,
+   51.456541
+  ],
+  "Emam Hossein": [
+   35.702216,
+   51.445721
+  ],
+  "Emam Khomeini": [
+   35.685525,
+   51.419885
+  ],
+  "Eram-e Sabz": [
+   35.717797,
+   51.30179
+  ],
+  "Fadak": [
+   35.726541,
+   51.475804
+  ],
+  "Farhangsara": [
+   35.730007,
+   51.546895
+  ],
+  "Ferdowsi": [
+   35.701335,
+   51.418507
+  ],
+  "Garmdarreh": [
+   35.751037,
+   51.081782
+  ],
+  "Gha'em": [
+   35.798769,
+   51.520988
+  ],
+  "Gheytariyeh": [
+   35.793045,
+   51.435008
+  ],
+  "Gholhak": [
+   35.772803,
+   51.437948
+  ],
+  "Golshahr": [
+   35.824879,
+   50.933065
+  ],
+  "Haram-e Motahhar-e Emam Khomeini": [
+   35.545185,
+   51.373194
+  ],
+  "Hasan Abad": [
+   35.686415,
+   51.410121
+  ],
+  "Helal Ahmar": [
+   35.66801,
+   51.387585
+  ],
+  "Hossein Abad": [
+   35.778856,
+   51.478771
+  ],
+  "Imam Khomeini Airport": [
+   35.406838,
+   51.154227
+  ],
+  "Iran Khodro": [
+   35.725609,
+   51.196807
+  ],
+  "Janbazan": [
+   35.733424,
+   51.484597
+  ],
+  "Javadiyeh": [
+   35.659116,
+   51.388142
+  ],
+  "Javanmard-e Ghassab": [
+   35.609933,
+   51.419522
+  ],
+  "Kahrizak": [
+   35.521558,
+   51.369254
+  ],
+  "Karaj": [
+   35.78701,
+   51.002705
+  ],
+  "Kargar": [
+   35.714935,
+   51.389576
+  ],
+  "Khajeh Abdollah-e Ansari": [
+   35.743426,
+   51.46347
+  ],
+  "Khayyam": [
+   35.6732,
+   51.416903
+  ],
+  "Kiyan Shahr": [
+   35.632845,
+   51.448599
+  ],
+  "Komeyl": [
+   35.680503,
+   51.379828
+  ],
+  "Mahdiyeh": [
+   35.667066,
+   51.39929
+  ],
+  "Maryam-e-Moghaddas": [
+   35.71543,
+   51.414545
+  ],
+  "Marzdaran": [
+   35.734555,
+   51.359461
+  ],
+  "Mehrabad Airport Terminal 1&2": [
+   35.695824,
+   51.324128
+  ],
+  "Mehrabad Airport Terminal 4&6": [
+   35.688655,
+   51.331122
+  ],
+  "Mellat": [
+   35.688484,
+   51.426821
+  ],
+  "Meydan-e Azadi": [
+   35.701162,
+   51.333327
+  ],
+  "Meydan-e Enghelab-e Eslami": [
+   35.701188,
+   51.389983
+  ],
+  "Meydan-e Ghiyam": [
+   35.670005,
+   51.437324
+  ],
+  "Meydan-e Hazrat-e Vali Asr": [
+   35.712026,
+   51.407869
+  ],
+  "Meydan-e Heravi": [
+   35.771865,
+   51.473393
+  ],
+  "Meydan-e Horr": [
+   35.690962,
+   51.388447
+  ],
+  "Meydan-e Jahad": [
+   35.720601,
+   51.408212
+  ],
+  "Meydan-e Ketab": [
+   35.777307,
+   51.355488
+  ],
+  "Meydan-e Khorasan": [
+   35.664139,
+   51.44515
+  ],
+  "Meydan-e Mohammadiyeh": [
+   35.668233,
+   51.416006
+  ],
+  "Meydan-e San'at": [
+   35.754471,
+   51.367396
+  ],
+  "Meydan-e Shohada": [
+   35.690468,
+   51.447574
+  ],
+  "Mirdamad": [
+   35.759826,
+   51.433819
+  ],
+  "Mirza-ye Shirazi": [
+   35.728102,
+   51.417444
+  ],
+  "Modafean-e Salamat": [
+   35.706679,
+   51.377344
+  ],
+  "Mohammad Shahr": [
+   35.802094,
+   50.964825
+  ],
+  "Moniriyeh": [
+   35.68108,
+   51.40159
+  ],
+  "Mosalla-ye Emam Khomeini": [
+   35.740463,
+   51.427096
+  ],
+  "Mowlavi": [
+   35.668182,
+   51.416013
+  ],
+  "Nabard": [
+   35.691598,
+   51.477463
+  ],
+  "Namayeshgah-e Shar-e Aftab": [
+   35.539874,
+   51.349153
+  ],
+  "Ne'mat Abad": [
+   35.633896,
+   51.347082
+  ],
+  "Nirou Havaei": [
+   35.692937,
+   51.488248
+  ],
+  "Nobonyad": [
+   35.790716,
+   51.478684
+  ],
+  "Ostad Mo'in": [
+   35.700121,
+   51.34461
+  ],
+  "Palayeshgah": [
+   35.559744,
+   51.399479
+  ],
+  "Panzdah-e Khordad": [
+   35.678003,
+   51.417534
+  ],
+  "Payaneh Jonoub": [
+   35.650762,
+   51.416638
+  ],
+  "Pirouzi": [
+   35.691008,
+   51.467918
+  ],
+  "Rahahan": [
+   35.65866,
+   51.398344
+  ],
+  "Roudaki": [
+   35.687618,
+   51.379088
+  ],
+  "Sa'di": [
+   35.693335,
+   51.424539
+  ],
+  "Sabalan": [
+   35.718206,
+   51.464657
+  ],
+  "Sarbaz-e Vatan": [
+   35.708965,
+   51.442825
+  ],
+  "Sarsabz": [
+   35.73532,
+   51.494914
+  ],
+  "Shademan": [
+   35.700665,
+   51.363505
+  ],
+  "Shahed-Bagher Shahr": [
+   35.546992,
+   51.38258
+  ],
+  "Shahid Arman Aliverdi (Kohsar)": [
+   35.770811,
+   51.279148
+  ],
+  "Shahid Ashrafi Esfahani": [
+   35.736001,
+   51.331756
+  ],
+  "Shahid Bagheri": [
+   35.733108,
+   51.516414
+  ],
+  "Shahid Beheshti": [
+   35.730966,
+   51.427073
+  ],
+  "Shahid Bokharaei": [
+   35.640657,
+   51.414943
+  ],
+  "Shahid Dadman": [
+   35.767048,
+   51.366129
+  ],
+  "Shahid Ghodousi": [
+   35.731446,
+   51.444375
+  ],
+  "Shahid Haghani": [
+   35.756276,
+   51.426616
+  ],
+  "Shahid Hemmat": [
+   35.748052,
+   51.425992
+  ],
+  "Shahid Kolahdouz": [
+   35.698259,
+   51.499856
+  ],
+  "Shahid Madani": [
+   35.709208,
+   51.453373
+  ],
+  "Shahid Mahallati": [
+   35.797909,
+   51.508173
+  ],
+  "Shahid Mofateh": [
+   35.72458,
+   51.427837
+  ],
+  "Shahid Navab Safavi": [
+   35.694462,
+   51.379233
+  ],
+  "Shahid Rezaei": [
+   35.652376,
+   51.444717
+  ],
+  "Shahid Sadr": [
+   35.785173,
+   51.435842
+  ],
+  "Shahid Sattari": [
+   35.736882,
+   51.319948
+  ],
+  "Shahid Sayyad-e Shirazi": [
+   35.735361,
+   51.458427
+  ],
+  "Shahid Sepahbod Ghasem Soleimani": [
+   35.959001,
+   50.719115
+  ],
+  "Shahid Zeynoddin": [
+   35.760523,
+   51.465489
+  ],
+  "Shahr-e Parand": [
+   35.464413,
+   50.976677
+  ],
+  "Shahr-e Rey": [
+   35.594728,
+   51.422335
+  ],
+  "Shahr-e Ziba": [
+   35.745684,
+   51.294694
+  ],
+  "Shahrak-e Azmayesh": [
+   35.731623,
+   51.371338
+  ],
+  "Shahrak-e Ekbatan": [
+   35.705426,
+   51.307651
+  ],
+  "Shahrak-e Shari'ati": [
+   35.644339,
+   51.369277
+  ],
+  "Shahran": [
+   35.753953,
+   51.288141
+  ],
+  "Shohada-ye Dowlat Abad": [
+   35.618896,
+   51.464612
+  ],
+  "Shohada-ye Haftom-e Tir": [
+   35.715324,
+   51.426272
+  ],
+  "Shohada-ye Hefdah-e Shahrivar": [
+   35.668383,
+   51.445417
+  ],
+  "Shohada-ye Kan": [
+   35.763503,
+   51.283461
+  ],
+  "Shoush": [
+   35.657419,
+   51.414134
+  ],
+  "Sohrevardi": [
+   35.731062,
+   51.436984
+  ],
+  "Tajrish": [
+   35.804649,
+   51.433488
+  ],
+  "Tarasht": [
+   35.716168,
+   51.343439
+  ],
+  "Teatr-e Shahr": [
+   35.701156,
+   51.405342
+  ],
+  "Tehran (Sadeghiyeh)": [
+   35.717577,
+   51.330962
+  ],
+  "Tehranpars": [
+   35.731032,
+   51.531745
+  ],
+  "Towhid": [
+   35.700853,
+   51.378564
+  ],
+  "Vardavard": [
+   35.744358,
+   51.151031
+  ],
+  "Varzeshgah-e Azadi": [
+   35.717235,
+   51.284032
+  ],
+  "Varzeshgah-e Takhti": [
+   35.670829,
+   51.508352
+  ],
+  "Yadegar-e Emam": [
+   35.734986,
+   51.346161
+  ],
+  "Zamzam": [
+   35.652588,
+   51.373299
+  ]
+ },
+ "STATION_INFO": {
+  "Abdol Abad": {
+   "addr": "بزرگراه شهید چراغی،ابتدای خیابان ورزش",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Aghdasiyeh": {
+   "addr": "تقاطع خیابان پاسداران و بزرگراه ارتش، اقدسیه",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Ahang": {
+   "addr": "بزرگراه شهید محلاتی، خیابان آهنگ",
+   "f": [
+    "wc",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Ali Abad": {
+   "addr": "جاده قدیم قم- سه راه پالایشگاه - خیابان شهید گلشنی",
+   "f": [
+    "wc",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Allameh Jafari": {
+   "addr": "",
+   "f": [
+    "atm",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Amir Kabir": {
+   "addr": "خیابان امیرکبیر، نرسیده به میدان شهدا",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Atmosfer": {
+   "addr": "کیلومتر 27 جاده مخصوص تهران کرج اتمسفر",
+   "f": [
+    "wc",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Ayatollah Kashani": {
+   "addr": "",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "disabled"
+   ]
+  },
+  "Ayatollah Taleghani": {
+   "addr": "تقاطع خیابان آیت اله طالقانی و خیابان شهید مفتح",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Azadegan": {
+   "addr": "بزرگراه سعیدی، نرسیده به بزرگراه آزادگان ابتدای شهید حیدری",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Bahar Shiraz": {
+   "addr": "خیابان بهار شیراز، جنب بیمارستان خانواده",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Baharestan": {
+   "addr": "خیابان بهارستان، جنب ساختمان وزارت فرهنگ و ارشاد اسلامی",
+   "f": [
+    "fastFood",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Basij": {
+   "addr": "محدوده بزرگراه بسیج - افسریه",
+   "f": [
+    "elevator",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Be'sat": {
+   "addr": "بزرگراه بعثت، تقاطع خیابان ۱۷ شهریور",
+   "f": [
+    "wc",
+    "atm",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Beryanak": {
+   "addr": "بزرگراه نواب، خیابان بریانک",
+   "f": [
+    "wc",
+    "elevator",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Bimeh": {
+   "addr": "بزرگراه شهید لشگری، ابتدای بیمه",
+   "f": [
+    "coffeeShop",
+    "atm",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Boostan-e Goftegou": {
+   "addr": "بزرگراه شهید چمران، جنب بوستان گفتگو",
+   "f": [
+    "wc",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Boostan-e Laleh": {
+   "addr": "بلوار کشاورز، ضلع شمالی پارک لاله",
+   "f": [
+    "wc",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Borj-e Milad-e Tehran": {
+   "addr": "بزرگراه شهید حکیم، ورودی برج میلاد",
+   "f": [
+    "wc",
+    "atm",
+    "elevator",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Chehel Tan-e Doulab": {
+   "addr": "خیابان پیروزی، خیابان دولاب",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Chitgar": {
+   "addr": "کیلومتر 8 اتوبان تهران کرج , روبروی کارخانه بهنوش , بلوار کوهک",
+   "f": [
+    "wc",
+    "elevator",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Daneshgah-e Elm-o San'at": {
+   "addr": "بزرگراه رسالت، چهار راه دردشت",
+   "f": [
+    "wc",
+    "elevator",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Daneshgah-e Emam Ali": {
+   "addr": "خیابان امام خمینی (ره)، روبروی مجلس",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Daneshgah-e Sharif": {
+   "addr": "خیابان حبیب الهی - شهید تیموری",
+   "f": [
+    "elevator",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Daneshgah-e Tarbiat Modarres": {
+   "addr": "بزرگراه جلال آل احمد، جنب دانشگاه تربیت مدرس",
+   "f": [
+    "wc",
+    "atm",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Darvazeh Dowlat": {
+   "addr": "خیابان انقلاب اسلامی , تقاطع سعدی شمالی و شهید مفتح",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "freeWifi",
+    "prayerRoom"
+   ]
+  },
+  "Darvazeh Shemiran": {
+   "addr": "خیابان بهارستان، میدان ابن سینا",
+   "f": [
+    "atm",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Doctor Habibollah": {
+   "addr": "خیابان آزادی - نرسیده به خیابان دکتر حبیب اله",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Doctor Shari'ati": {
+   "addr": "خیابان دکتر شریعتی، بالاتر از بلوار میرداماد",
+   "f": [
+    "elevator",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Ebn-e Sina": {
+   "addr": "خیابان پیروزی ,چهارصد دستگاه( تقاطع اتوبان امام علی (ع) و پیروزی)",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Emam Hossein": {
+   "addr": "میدان امام حسین (ع) - تقاطع خیابان انقلاب اسلامی و شهید مدنی",
+   "f": [
+    "fastFood",
+    "elevator",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Emam Khomeini": {
+   "addr": "میدان امام خمینی (ره)",
+   "f": [
+    "fastFood",
+    "elevator",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "freeWifi",
+    "prayerRoom"
+   ]
+  },
+  "Eram-e Sabz": {
+   "addr": "ارم سبز",
+   "f": [
+    "wc",
+    "coffeeShop",
+    "groceryStore",
+    "fastFood",
+    "atm",
+    "elevator",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Fadak": {
+   "addr": "خیابان شهید مدنی، روبروی ساختمان های مسکونی دادگستری",
+   "f": [
+    "atm",
+    "bicycleParking",
+    "waterCooler",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Farhangsara": {
+   "addr": "تهرانپارس، اول خیابان درختی , روبه روی فرهنگسرای اشراق",
+   "f": [
+    "atm",
+    "waterCooler",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Ferdowsi": {
+   "addr": "میدان فردوسی",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Garmdarreh": {
+   "addr": "کیلومتر ۲۳ بزرگراه تهران-کرج، جنب اردوگاه آموزشی قدس",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Gha'em": {
+   "addr": "بلوار نیروی هوایی، میدان اول شهرک",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Gheytariyeh": {
+   "addr": "خیابان دکترشریعتی - روبه روی پل رومی",
+   "f": [
+    "fastFood",
+    "bicycleParking",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Gholhak": {
+   "addr": "خیابان دکترشریعتی، بالاتر از دو راهی قلهک، نرسیده به خیابان دولت",
+   "f": [
+    "fastFood",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Golshahr": {
+   "addr": "کرج-45 متری گلشهر- خیابان اختر غربی",
+   "f": [
+    "wc",
+    "coffeeShop",
+    "groceryStore",
+    "fastFood",
+    "atm",
+    "elevator",
+    "bicycleParking",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Haram-e Motahhar-e Emam Khomeini": {
+   "addr": "ضلع شرقی حرم امام خمینی - بلوار اصلی بهشت زهرا",
+   "f": [
+    "fastFood",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Hasan Abad": {
+   "addr": "میدان حسن آباد",
+   "f": [
+    "fastFood",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Helal Ahmar": {
+   "addr": "خیابان کارگر جنوبی، میدان رازی (گمرک)، خیابان هلال احمر",
+   "f": [
+    "wc",
+    "atm",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Hossein Abad": {
+   "addr": "تقاطع خیابان مغان و بزرگراه شهید صیاد شیرازی",
+   "f": [
+    "fastFood",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Imam Khomeini Airport": {
+   "addr": "فرودگاه بین المللی امام خمینی (ره)",
+   "f": [
+    "wc",
+    "coffeeShop",
+    "groceryStore",
+    "fastFood",
+    "atm",
+    "elevator",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Iran Khodro": {
+   "addr": "کیلومتر 14 اتوبان تهران کرج , جنب باشگاه ایران خودرو",
+   "f": [
+    "wc",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Janbazan": {
+   "addr": "خیابان شهید مدنی، بالاتر از خیابان گلبرگ",
+   "f": [
+    "elevator",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Javadiyeh": {
+   "addr": "حد فاصل پل جوادیه و میدان رباط کریم",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Javanmard-e Ghassab": {
+   "addr": "بلوار شهید دستواره جنوبی - بین میدان مادر و نماز",
+   "f": [
+    "wc",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Kahrizak": {
+   "addr": "جاده قدیم قم - بعداز درب اصلی بهشت زهرا (س) - جنب پارک لاله",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Karaj": {
+   "addr": "کرج , پل فردیس , جنب میدان شهید سلطانی , ابتدای جاده ملارد",
+   "f": [
+    "wc",
+    "elevator",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Kargar": {
+   "addr": "خیابان کارگر شمالی، تقاطع بلوار کشاورز",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Khajeh Abdollah-e Ansari": {
+   "addr": "بلوار خواجه عبدالله انصاری",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Khayyam": {
+   "addr": "خیابان خیام شمالی , پایین تر از چهارراه گلوبندک , جنب امامزاده",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Kiyan Shahr": {
+   "addr": "کیانشهر، میدان امام رضا (ع)",
+   "f": [
+    "wc",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Komeyl": {
+   "addr": "محدوده بزرگراه شهیدنواب صفوی با جنوب خیابان کمیل",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Mahdiyeh": {
+   "addr": "تقاطع خیابان مولوی و خیابان ولیعصر، مهدیه تهران",
+   "f": [
+    "wc",
+    "atm",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Maryam-e-Moghaddas": {
+   "addr": "خیابان کریمخان زند، خیابان شهید نجات اللهی (ویلا)",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "disabled"
+   ]
+  },
+  "Marzdaran": {
+   "addr": "بزرگراه یادگار امام، بلوار مرزداران",
+   "f": [
+    "wc",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Mehrabad Airport Terminal 1&2": {
+   "addr": "میدان آزادی، پایانه ۲ فرودگاه مهرآباد",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Mehrabad Airport Terminal 4&6": {
+   "addr": "میدان آزادی، پایانه ۶ فرودگاه مهرآباد",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Mellat": {
+   "addr": "خیابان اکباتان، سه راهی ملت - اکباتان",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Meydan-e Azadi": {
+   "addr": "میدان آزادی - ابتدای بزرگراه شهید برادران رحمانی",
+   "f": [
+    "fastFood",
+    "bicycleParking",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Meydan-e Enghelab-e Eslami": {
+   "addr": "میدان انقلاب اسلامی،ابتدای خیابان آزادی، کوچه شهید جنتی",
+   "f": [
+    "coffeeShop",
+    "fastFood",
+    "atm",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Meydan-e Ghiyam": {
+   "addr": "میدان قیام",
+   "f": [
+    "wc",
+    "atm",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Meydan-e Hazrat-e Vali Asr": {
+   "addr": "خیابان ولیعصر، میدان ولیعصر",
+   "f": [
+    "fastFood",
+    "elevator",
+    "waterCooler",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Meydan-e Heravi": {
+   "addr": "اتوبان صیاد شیرازی٬ بالاتر از خیابان موسوی",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Meydan-e Horr": {
+   "addr": "خیابان کارگر جنوبی، تقاطع پاستور و دانشگاه جنگ",
+   "f": [
+    "elevator",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Meydan-e Jahad": {
+   "addr": "خیابان ولیعصر، تقاطع خیابان دکتر فاطمی",
+   "f": [
+    "fastFood",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Meydan-e Ketab": {
+   "addr": "سعادت آباد، میدان کتاب",
+   "f": [
+    "wc",
+    "fastFood",
+    "atm",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Meydan-e Khorasan": {
+   "addr": "میدان خراسان",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "disabled"
+   ]
+  },
+  "Meydan-e Mohammadiyeh": {
+   "addr": "میدان محمدیه(اعدام) , تقاطع خیابان خیام و مولوی",
+   "f": [
+    "elevator",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Meydan-e San'at": {
+   "addr": "محدوده ضلع شمالی میدان صنعت",
+   "f": [
+    "fastFood",
+    "bicycleParking",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Meydan-e Shohada": {
+   "addr": "خیابان پیروزی تقاطع 17 شهریور،نرسیده به میدان شهدا، جنب اداره برق",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Mirdamad": {
+   "addr": "بلوار میرداماد، جنب پمپ بنزین، زیر ساختمان رز میرداماد",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Mirza-ye Shirazi": {
+   "addr": "خیابان بهشتی، مابین میرزای شیرازی و قائم مقام فرهانی",
+   "f": [
+    "fastFood",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Modafean-e Salamat": {
+   "addr": "خیابان ستارخان، جنب بیمارستان امام خمینی",
+   "f": [
+    "wc",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Mohammad Shahr": {
+   "addr": "اتوبان ( تهران - کرج ) جاده محمد شهر",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Moniriyeh": {
+   "addr": "خیابان ولیعصر(عج) میدان منیریه",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Mosalla-ye Emam Khomeini": {
+   "addr": "بزرگراه رسالت ، شمال مصلی ، روبروی سازمان فرهنگ و ارتباطات اسلامی",
+   "f": [
+    "fastFood",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Mowlavi": {
+   "addr": "خیابان مولوی، چهارراه مولوی",
+   "f": [
+    "wc",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Nabard": {
+   "addr": "خیابان پیروزی , چهار راه کوکاکولا , جنب مجتمع تجاری کسا",
+   "f": [
+    "groceryStore",
+    "atm",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Namayeshgah-e Shar-e Aftab": {
+   "addr": "شهر آفتاب",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Ne'mat Abad": {
+   "addr": " بزرگراه سعیدی , روبروی خیابان سهیل",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Nirou Havaei": {
+   "addr": "خیابان پیروزی- بین خیابانهای چهارم و پنجم نیرو هوایی",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Nobonyad": {
+   "addr": "نوبنیاد، ابتدای اقدسیه",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Ostad Mo'in": {
+   "addr": "خیابان آزادی- قبل از میدان آزادی - تقاطع خیابان نور بخش",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Palayeshgah": {
+   "addr": "شهرری جاده قدیم قم نرسیده به باقرشهر روبروی پالایشگاه",
+   "f": [
+    "wc",
+    "coffeeShop",
+    "atm",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Panzdah-e Khordad": {
+   "addr": "تقاطع خیابان های پانزد خرداد و خیام - چهارراه گلوبندک",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Payaneh Jonoub": {
+   "addr": "خیابان عباسی , ضلع شمال غربی پایانه جنوب",
+   "f": [
+    "fastFood",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Pirouzi": {
+   "addr": "خیابان پیروزی –قبل از خیابان شهید حسن پورمند",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Rahahan": {
+   "addr": "میدان راه آهن",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Roudaki": {
+   "addr": "بزرگراه نواب، تقاطع خیابان رودکی (سلسبیل)",
+   "f": [
+    "wc",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Sa'di": {
+   "addr": "میدان استقلال - (میدان مخبرالدوله)",
+   "f": [
+    "fastFood",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Sabalan": {
+   "addr": "تقاطع خیابان های شهید مدنی و سبلان",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Sarbaz-e Vatan": {
+   "addr": "خیابان سپاه، میدان سپاه",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "disabled"
+   ]
+  },
+  "Sarsabz": {
+   "addr": "بزگراه رسالت، چهارراه شهید آیت",
+   "f": [
+    "fastFood",
+    "bicycleParking",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shademan": {
+   "addr": "تقاطع خیابان های آزادی و آذربایجان",
+   "f": [
+    "fastFood",
+    "elevator",
+    "bicycleParking",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahed-Bagher Shahr": {
+   "addr": "اتوبان شهید کاظمی، روبه روی درب شمالی بهشت زهرا",
+   "f": [
+    "groceryStore",
+    "atm",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Shahid Arman Aliverdi (Kohsar)": {
+   "addr": "انتهای بزرگراه آبشناسان، شهران شمالی، بلوار کوهسار",
+   "f": [
+    "elevator",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "disabled"
+   ]
+  },
+  "Shahid Ashrafi Esfahani": {
+   "addr": "بزرگراه شهید اشرفی اصفهانی، تقاطع بزرگراه حکیم",
+   "f": [
+    "wc",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahid Bagheri": {
+   "addr": "تقاطع بزرگراه رسالت و شهید باقری",
+   "f": [
+    "groceryStore",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahid Beheshti": {
+   "addr": "تقاطع خیابان های شهید بهشتی و شهید مفتح",
+   "f": [
+    "elevator",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "freeWifi",
+    "prayerRoom"
+   ]
+  },
+  "Shahid Bokharaei": {
+   "addr": "خیابان شهید رجایی , خیابان ابریشم , 100متری شهید همدانی",
+   "f": [
+    "wc",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Shahid Dadman": {
+   "addr": "شهرک غرب، بلوار شهید دادمان",
+   "f": [
+    "wc",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahid Ghodousi": {
+   "addr": "خیابان شریعتی - تقاطع خیابان شهید بهشتی",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahid Haghani": {
+   "addr": "بزرگراه شهید حقانی - جنب پارک طالقانی",
+   "f": [
+    "fastFood",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Shahid Hemmat": {
+   "addr": "بزرگراه شهید همت ، جنب سازمان فرهنگ و ارتباطات اسلامی",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Shahid Kolahdouz": {
+   "addr": "ابتدای بزرگراه شهید دوران،بالاتر از بانک سپه",
+   "f": [
+    "elevator",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahid Madani": {
+   "addr": "خیابان شهید مدنی، بالاتر از بیمارستان امام حسین (ع)",
+   "f": [
+    "elevator",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahid Mahallati": {
+   "addr": "بزرگراه لشگرک - تقاطع بلوار ارتش - ابتدای شهرک شهید محلاتی",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahid Mofateh": {
+   "addr": "تقاطع خیابان های استاد شهید مطهری و شهید مفتح",
+   "f": [
+    "fastFood",
+    "bicycleParking",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Shahid Navab Safavi": {
+   "addr": "تقاطع بزرگراه شهید نواب صفوی و خیابان آذربایجان",
+   "f": [
+    "fastFood",
+    "elevator",
+    "bicycleParking",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahid Rezaei": {
+   "addr": "خیابان خراسان، خیابان شهید رضایی (منصور)",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahid Sadr": {
+   "addr": "100 متر بعد از تقاطع بزرگراه شهید صدر و خیابان دکتر شریعتی",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Shahid Sattari": {
+   "addr": "بزرگراه شهید ستاری، تقاطع بزرگراه حکیم",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahid Sayyad-e Shirazi": {
+   "addr": "تفاطع بزگراه صیاد شیرازی و مسیل باختر",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahid Sepahbod Ghasem Soleimani": {
+   "addr": "کرج، مهرشهر، انتهای بلوار ارم",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "disabled"
+   ]
+  },
+  "Shahid Zeynoddin": {
+   "addr": "بزرگراه صیاد شیرازی، تقاطع بزرگراه شهید زین‌الدین",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahr-e Parand": {
+   "addr": "شهر جدید پرند",
+   "f": [
+    "elevator",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "disabled"
+   ]
+  },
+  "Shahr-e Rey": {
+   "addr": "شهر ری , میدان فرمانداری , خیابان مدرس",
+   "f": [
+    "wc",
+    "fastFood",
+    "elevator",
+    "bicycleParking",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Shahr-e Ziba": {
+   "addr": "شهران، بلوار شهرزیبا",
+   "f": [
+    "elevator",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "disabled"
+   ]
+  },
+  "Shahrak-e Azmayesh": {
+   "addr": "بزرگراه شیخ فضل الله نوری، ورودی شهرک آزمایش",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahrak-e Ekbatan": {
+   "addr": "فاز دو شهرک اکباتان- روبروی بلوک 13",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahrak-e Shari'ati": {
+   "addr": "بزرگراه شهید چراغی، جوانه",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shahran": {
+   "addr": "شهران، میدان الغدیر",
+   "f": [
+    "elevator",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "disabled"
+   ]
+  },
+  "Shohada-ye Dowlat Abad": {
+   "addr": "دولت آباد، بلوار قدس",
+   "f": [
+    "wc",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Shohada-ye Haftom-e Tir": {
+   "addr": "میدان هفت تیر",
+   "f": [
+    "fastFood",
+    "elevator",
+    "waterCooler",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Shohada-ye Hefdah-e Shahrivar": {
+   "addr": "خیابان ۱۷ شهریور، تقاطع خیابان امیرکبیر",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "disabled"
+   ]
+  },
+  "Shohada-ye Kan": {
+   "addr": "بزرگراه همت، ورودی کن",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "disabled"
+   ]
+  },
+  "Shoush": {
+   "addr": "تقاطع خیابان های شوش و خیام",
+   "f": [
+    "elevator",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Sohrevardi": {
+   "addr": "خیابان عباس آباد، روبروی بلوار یوسفی",
+   "f": [
+    "fastFood",
+    "bicycleParking",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Tajrish": {
+   "addr": "خیابان شریعتی-ضلع جنوب غربی میدان قدس",
+   "f": [
+    "fastFood",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Tarasht": {
+   "addr": "خیابان محمدعلی جناح، بلوار شهید گلاب، بلوار شهید چوب تراش",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Teatr-e Shahr": {
+   "addr": "خیابان انقلاب اسلامی، چهارراه ولیعصر(عج)",
+   "f": [
+    "coffeeShop",
+    "groceryStore",
+    "fastFood",
+    "atm",
+    "bicycleParking",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Tehran (Sadeghiyeh)": {
+   "addr": "بزرگراه محمد علی جناح، خیابان سازمان آب",
+   "f": [
+    "wc",
+    "groceryStore",
+    "fastFood",
+    "elevator",
+    "waterCooler",
+    "cleanFood",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "prayerRoom"
+   ]
+  },
+  "Tehranpars": {
+   "addr": "بزرگراه رسالت بعد از چهارراه تیرانداز نبش اخوت",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Towhid": {
+   "addr": "خیابان آزادی - شمال شرقی تقاطع خیابان آزادی و شهید نواب صفوی",
+   "f": [
+    "elevator",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Vardavard": {
+   "addr": "کیلومتر 16 بزرگراه تهران کرج - خیابان دارو پخش",
+   "f": [
+    "wc",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Varzeshgah-e Azadi": {
+   "addr": "اتوبان کرج - جنب مجموعه ورزشی آزادی",
+   "f": [
+    "elevator",
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Varzeshgah-e Takhti": {
+   "addr": "بزرگراه بسیج، جنب ورزشگاه تختی",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan",
+    "disabled"
+   ]
+  },
+  "Yadegar-e Emam": {
+   "addr": "بزرگراه یادگار امام، تقاطع خیابان سازمان آب",
+   "f": [
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  },
+  "Zamzam": {
+   "addr": "بزرگراه شهید چراغی",
+   "f": [
+    "bicycleParking",
+    "blindPath",
+    "fireSuppressionSystem",
+    "fireExtinguisher",
+    "metroPolice",
+    "creditTicketSales",
+    "waitingChair",
+    "camera",
+    "trashCan"
+   ]
+  }
+ }
+}
