@@ -1,93 +1,126 @@
-7Khat (7-Line) — Tehran Public Transit & Routing
+# 7Khat (7-Line)
+### Tehran Public Transit & Routing
 
-7Khat is a Tehran-focused public transit and routing project built with Node.js and Python. It is designed to make navigating Tehran's interconnected 7-line transit network clearer, faster, and more practical for everyday commuters.
+**7Khat** is a Tehran-focused public transportation and route-planning project built with **Node.js** and **Python**.
 
-Note: Replace placeholder commands, repository URLs, and directory paths below to match your exact repository layout.
+The project aims to make navigating Tehran's interconnected 7-line transit network easier, faster, and more accessible by providing a structured approach to public transit data and route planning.
 
-Why 7Khat?
+## 🚇 Why 7Khat?
 
-Global mapping apps often miss practical local context when routing across complex urban transit systems. 7Khat focuses on:
+Navigating a complex public transportation network can be challenging, especially when multiple lines and transfers are involved.
 
-Tehran-specific routing: Built around actual city corridors, stations, and multi-line transfers across the 7 lines.
+7Khat focuses on:
 
-Reduced transfer friction: Highlights clearer, more realistic paths for everyday riders instead of purely theoretical routes.
+- **Tehran-Focused Routing:** Designed around Tehran's public transit network, including its lines, stations, and transfer points.
+- **Simplified Transfers:** Helping commuters identify clearer and more practical routes between stations.
+- **Structured Transit Data:** Using Python-based tools to process, organize, and validate station and line datasets.
+- **Flexible Architecture:** Combining Node.js application logic with Python data-processing workflows.
 
-Structured transit data: Uses Python workflows to normalize, clean, and validate station/line datasets alongside Node.js application and routing logic.
+## 🛠️ Tech Stack
 
-Tech Stack
+| Technology | Purpose |
+|---|---|
+| Node.js | Application logic, APIs, and routing services |
+| Python | Data processing, normalization, and validation |
 
-Node.js — Application/API layer and routing service logic
+## 📁 Project Structure
 
-Python — Data processing, normalization, and validation scripts
-
-Project Structure
-
-A typical layout for the repository:
-
+```text
 7khat/
-├── src/                # Node.js source code (routing / API)
-├── scripts/            # Python scripts (data processing / validation)
-├── data/               # Transit line & station datasets
-├── package.json        # Node.js dependencies and scripts
-├── requirements.txt    # Python dependencies
+├── src/                 # Node.js application source
+├── scripts/             # Python data-processing scripts
+├── data/                # Transit lines and station datasets
+├── package.json         # Node.js dependencies and scripts
+├── requirements.txt     # Python dependencies
 └── README.md
+```
 
+*Note: The directory structure above is illustrative and may vary depending on the actual repository layout.*
 
-Getting Started
+## 🚀 Getting Started
 
-Prerequisites
+### Prerequisites
 
-Node.js (v18+ recommended)
+Make sure you have the following installed:
 
-Python (3.10+ recommended)
+- [Node.js](https://nodejs.org/) (v18 or later recommended)
+- [Python](https://www.python.org/) (3.10 or later recommended)
+- Git
 
-Installation
+### Installation
 
-Clone the repository
+**1. Clone the repository**
 
+```bash
 git clone https://github.com/<your-username>/<your-repo-name>.git
 cd <your-repo-name>
+```
 
+**2. Install Node.js dependencies**
 
-Install Node.js dependencies
-
+```bash
 npm install
+```
 
+**3. Set up the Python environment**
 
-Set up Python environment & dependencies
-
+```bash
 python -m venv .venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+```
+
+Activate the virtual environment:
+
+```bash
+# Windows
+.venv\Scripts\activate
+
+# Linux / macOS
+source .venv/bin/activate
+```
+
+Install Python dependencies:
+
+```bash
 pip install -r requirements.txt
+```
 
+## ▶️ Usage
 
-Usage
+### Run Python Scripts
 
-Run Python data / validation scripts
-
+```bash
 python scripts/<your-script>.py
+```
 
+### Start the Node.js Application
 
-Run the Node.js application
-
+```bash
 npm start
+```
 
+*Make sure to replace the example commands with the actual scripts available in the repository.*
 
-Roadmap
+## 🗺️ Roadmap
 
-[ ] Refine pathfinding and transfer edge cases across all 7 lines
+- [ ] Refine route-finding algorithms and transfer handling across all 7 lines.
+- [ ] Expand automated tests for important commuter routes.
+- [ ] Improve station and transit-line data validation.
+- [ ] Add detailed usage examples and API documentation.
+- [ ] Improve project documentation for contributors.
 
-[ ] Expand automated tests for critical commuter routes
+## 🤝 Contributing
 
-[ ] Improve station/line dataset validation and documentation
+Contributions are welcome!
 
-[ ] Add clearer examples and API/CLI usage docs for contributors
+Whether you want to report a bug, improve routing logic, or correct transit data, your contributions can help make 7Khat better.
 
-Contributing
+To contribute:
 
-Contributions, bug reports, and local transit data corrections are welcome!
-Please open an issue or submit a pull request with clear details about the route, station, or transfer you are updating.
+1. Open an issue describing the proposed change or problem.
+2. Fork the repository.
+3. Create a new branch for your changes.
+4. Submit a pull request with a clear description.
 
-License
+## 📄 License
 
-This project is open source. Specify your license here (e.g., MIT).
+This project is open source. Licensing information will be added once a license is selected.
