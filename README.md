@@ -1,4 +1,4 @@
-# 7Khat (7-Line)
+# 7Khat
 ### Tehran Public Transit & Routing
 
 **7Khat** is a Tehran-focused public transportation and route-planning project built with **Node.js** and **Python**.
